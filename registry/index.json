@@ -24390,7 +24390,7 @@
   },
   {
     "id": "showcase-ballpit",
-    "title": "Tactile Ballpit",
+    "title": "Bead Pit",
     "category": "Animated backgrounds",
     "group": "Backgrounds",
     "collections": [
@@ -24408,15 +24408,8 @@
       "physics"
     ],
     "tier": "free",
-    "desc": "A small pile of dimensional spheres responds to pointer collisions, gravity, and impulse. Pairwise collision resolution separates the bodies, while damping keeps the motion controlled.",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      324,
-      168
-    ],
+    "desc": "A pit of graphite and amber beads. The pointer is a lit collider that shoulders through the pile, a click scatters it, and the glowing beads throw warm light on their neighbours as they tumble and settle.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -24424,11 +24417,11 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/showcase-ballpit",
-    "thumb": "hero",
-    "module": "registry/m/showcase-ballpit.js?v=b263b43c0d",
+    "thumb": "full",
+    "module": "registry/m/showcase-ballpit.js?v=8d9d7a0fef",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/showcase-ballpit.json?v=b242cd5af5",
+    "sourcePreview": "registry/p/showcase-ballpit.json?v=93a755b2ef",
     "assetRefs": {},
     "rootClass": "d-showcase-balls",
     "controls": [
@@ -32411,13 +32404,14 @@
   },
   {
     "id": "fx-vortex",
-    "title": "Vortex",
+    "title": "Particle Eddy",
     "category": "Animated backgrounds",
     "group": "Backgrounds",
     "collections": [],
     "trigger": "ambient",
     "tags": [
-      "vortex",
+      "eddy",
+      "particles",
       "extension",
       "native",
       "accessible",
@@ -32429,7 +32423,7 @@
       "accessible"
     ],
     "tier": "free",
-    "desc": "A seeded particle field spirals inward through a drifting flow. Source time drives every orbit, and pointer, touch or Arrow keys move the centre.",
+    "desc": "Streaks of light orbit a tilted funnel, faster near the throat, and sink into a glowing core. Additive trails linger briefly; the pointer, touch or arrow keys steer the eddy and quick movement stirs it.",
     "designSize": "bleed",
     "stage": {
       "theme": "dark",
@@ -32439,10 +32433,10 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/fx-vortex",
     "thumb": "full",
-    "module": "js/demos.fxext.fx-vortex.js?v=e51fe8add5",
+    "module": "js/demos.fxext.fx-vortex.js?v=03f9f8b32a",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/fx-vortex.json?v=70ea712f3f",
+    "sourcePreview": "registry/p/fx-vortex.json?v=831844b4a8",
     "assetRefs": {},
     "rootClass": "d-ext-fx-vortex",
     "controls": [],
@@ -32451,18 +32445,20 @@
       "reducedMotion": true
     },
     "hint": "Particles spiral into the centre",
-    "sourceName": "Seen on: Aceternity Vortex and Originkit Tornado patterns",
+    "sourceName": "Original INTRX effect, written from scratch (Canvas 2D, additive light).",
     "isNew": true
   },
   {
     "id": "fx-lamp",
-    "title": "Lamp Glow",
+    "title": "Overhead Light",
     "category": "Animated backgrounds",
     "group": "Backgrounds",
     "collections": [],
     "trigger": "scroll",
     "tags": [
-      "lamp",
+      "light",
+      "beam",
+      "dimmer",
       "extension",
       "native",
       "accessible",
@@ -32474,7 +32470,7 @@
       "accessible"
     ],
     "tier": "free",
-    "desc": "Scroll to widen a soft conic beam above Light the way. The light, blur and headline resolve from their current progress; native scroll and keyboard remain available.",
+    "desc": "A linear pendant hangs over a dark room. Scrolling is the dimmer: it widens the beam, fills the floor pool, lets dust catch the light and brings the headline out of the dark.",
     "designSize": "bleed",
     "stage": {
       "theme": "dark",
@@ -32484,13 +32480,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/fx-lamp",
     "thumb": "full",
-    "module": "js/demos.fxext.fx-lamp.js?v=f3ddf7f9eb",
+    "module": "js/demos.fxext.fx-lamp.js?v=2f1ab7f10d",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/fx-lamp.json?v=a33500e062",
-    "assetRefs": {
-      "svg-fx-ext-0": "assets/components/fx-ext/fx-ext-0.svg"
-    },
+    "sourcePreview": "registry/p/fx-lamp.json?v=5ad446605a",
+    "assetRefs": {},
     "rootClass": "d-ext-fx-lamp",
     "controls": [],
     "a11y": {
@@ -32498,7 +32492,7 @@
       "reducedMotion": true
     },
     "hint": "A soft beam widens over the headline",
-    "sourceName": "Seen on: Aceternity Lamp Effect pattern",
+    "sourceName": "Original INTRX effect, written from scratch (Canvas 2D, additive light).",
     "isNew": true
   },
   {
@@ -32708,13 +32702,15 @@
   },
   {
     "id": "fx-background-boxes",
-    "title": "Background Boxes",
+    "title": "Isometric Tile Field",
     "category": "Patterns",
     "group": "Backgrounds",
     "collections": [],
     "trigger": "hover",
     "tags": [
-      "boxes",
+      "isometric",
+      "tiles",
+      "grid",
       "extension",
       "native",
       "accessible",
@@ -32726,7 +32722,7 @@
       "accessible"
     ],
     "tier": "free",
-    "desc": "A skewed field of cells lights beneath the pointer and fades behind its path. Touch and Arrow keys move the active cell while ordinary vertical scrolling remains available.",
+    "desc": "An isometric floor of dark tiles. The tile under the pointer rises on its side faces and heats from ember to white, its neighbours warm, and a short trail cools behind the path. Arrow keys move a lit tile one cell at a time.",
     "designSize": "bleed",
     "stage": {
       "theme": "dark",
@@ -32736,13 +32732,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/fx-background-boxes",
     "thumb": "full",
-    "module": "js/demos.fxext.fx-background-boxes.js?v=e0426aa727",
+    "module": "js/demos.fxext.fx-background-boxes.js?v=b58918934f",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/fx-background-boxes.json?v=71a61d91ab",
-    "assetRefs": {
-      "svg-fx-ext-1": "assets/components/fx-ext/fx-ext-1.svg"
-    },
+    "sourcePreview": "registry/p/fx-background-boxes.json?v=accf290be6",
+    "assetRefs": {},
     "rootClass": "d-ext-fx-boxes",
     "controls": [],
     "a11y": {
@@ -32750,7 +32744,7 @@
       "reducedMotion": true
     },
     "hint": "Cells light up softly as the pointer crosses them",
-    "sourceName": "Seen on: Aceternity Background Boxes pattern",
+    "sourceName": "Original INTRX effect, written from scratch (Canvas 2D, additive light).",
     "isNew": true
   },
   {
@@ -36538,14 +36532,14 @@
       "accessible"
     ],
     "tier": "free",
-    "desc": "Pull the ticket stub along its perforation. Paper fibers reveal as the tear advances; a complete tear separates the stub and a partial pull springs back.",
+    "desc": "Tear the stub off a concert ticket. The perforation parts from the top down and shows pale paper fibre; a full tear frees the stub, a partial pull springs back and keeps the torn part.",
     "designSize": [
       640,
       520
     ],
     "thumbDesignSize": [
-      244,
-      160
+      300,
+      216
     ],
     "stage": {
       "theme": "dark",
@@ -36555,13 +36549,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/skeuo-tear-ticket",
     "thumb": "hero",
-    "module": "js/demos.skeuoext.skeuo-tear-ticket.js?v=6e859a91f4",
+    "module": "js/demos.skeuoext.skeuo-tear-ticket.js?v=329faab8ea",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/skeuo-tear-ticket.json?v=3bb12c07e9",
-    "assetRefs": {
-      "svg-skeuo-ext-0": "assets/components/skeuo-ext/skeuo-ext-0.svg"
-    },
+    "sourcePreview": "registry/p/skeuo-tear-ticket.json?v=dcfa97d75c",
+    "assetRefs": {},
     "rootClass": "d-ext-skeuo-ticket",
     "controls": [
       {
@@ -36596,14 +36588,14 @@
       "accessible"
     ],
     "tier": "free",
-    "desc": "Grab and fling a badge suspended on two flexible straps. A fixed-step Verlet rope carries the release momentum and settles naturally.",
+    "desc": "Grab and fling a conference badge hanging from two printed woven straps. Each strap is a Verlet chain, so release momentum carries into a natural swing that settles on its own.",
     "designSize": [
       640,
       520
     ],
     "thumbDesignSize": [
-      244,
-      200
+      300,
+      216
     ],
     "stage": {
       "theme": "dark",
@@ -36613,13 +36605,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/skeuo-lanyard-badge",
     "thumb": "hero",
-    "module": "js/demos.skeuoext.skeuo-lanyard-badge.js?v=f8e545f64d",
+    "module": "js/demos.skeuoext.skeuo-lanyard-badge.js?v=e03aab4eea",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/skeuo-lanyard-badge.json?v=d0786f6afc",
+    "sourcePreview": "registry/p/skeuo-lanyard-badge.json?v=0f5d14121a",
     "assetRefs": {
-      "svg-skeuo-ext-1": "assets/components/skeuo-ext/skeuo-ext-1.svg",
-      "svg-skeuo-ext-2": "assets/components/skeuo-ext/skeuo-ext-2.svg",
       "photo-portraitC1": "assets/images/portraitC1-800.webp"
     },
     "rootClass": "d-ext-skeuo-lanyard",
@@ -36672,14 +36662,14 @@
       "accessible"
     ],
     "tier": "free",
-    "desc": "Select a card in the wallet pocket. It lifts into view with a moving sheen while the other cards tuck back; dragging can change or return the selection.",
+    "desc": "Lift a card out of a stitched leather wallet: a graphite debit card, an orange transit pass and an ivory membership card. The chosen card rises on a spring with a sweep of shine while the others tuck deeper; drag up to lift, down to tuck.",
     "designSize": [
       640,
       520
     ],
     "thumbDesignSize": [
-      244,
-      180
+      300,
+      216
     ],
     "stage": {
       "theme": "dark",
@@ -36689,10 +36679,10 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/skeuo-wallet-cards",
     "thumb": "hero",
-    "module": "js/demos.skeuoext.skeuo-wallet-cards.js?v=902b16daf9",
+    "module": "js/demos.skeuoext.skeuo-wallet-cards.js?v=a168b073b7",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/skeuo-wallet-cards.json?v=fd6eb4f9b7",
+    "sourcePreview": "registry/p/skeuo-wallet-cards.json?v=ec23abd750",
     "assetRefs": {},
     "rootClass": "d-ext-skeuo-wallet",
     "controls": [

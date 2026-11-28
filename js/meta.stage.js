@@ -12556,10 +12556,7 @@ INTRX.meta({
     ]
   },
   "showcase-ballpit": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -12582,12 +12579,8 @@ INTRX.meta({
       "physics"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      324,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "showcase-ripple-grid": {
     "designSize": [
@@ -18696,8 +18689,8 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "thumbDesignSize": [
-      244,
-      160
+      300,
+      216
     ],
     "origin": "extension",
     "isNew": true,
@@ -18731,8 +18724,8 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "thumbDesignSize": [
-      244,
-      200
+      300,
+      216
     ],
     "origin": "extension",
     "isNew": true,
@@ -18766,8 +18759,8 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "thumbDesignSize": [
-      244,
-      180
+      300,
+      216
     ],
     "origin": "extension",
     "isNew": true,
