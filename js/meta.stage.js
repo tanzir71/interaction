@@ -8626,10 +8626,7 @@ INTRX.meta({
     ]
   },
   "particles-constellation": {
-    "designSize": [
-      400,
-      472
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -8637,41 +8634,30 @@ INTRX.meta({
     "trigger": "hover",
     "controls": [
       {
+        "action": "mode",
+        "label": "Repel",
+        "ariaLabel": "Repel nodes instead of attracting them"
+      },
+      {
         "action": "toggle",
         "label": "Pause field"
-      },
-      {
-        "action": "mode",
-        "label": "Mode repel"
-      },
-      {
-        "action": "reset",
-        "label": "Restart"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
+    "tier": "free",
+    "thumb": "full",
     "useCases": [
       "canvas",
       "particles",
-      "proximity"
+      "network background"
     ],
-    "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "addedAt": "2026-11"
   },
   "gradient-mesh-drift": {
-    "designSize": [
-      400,
-      472
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -8679,37 +8665,29 @@ INTRX.meta({
     "trigger": "ambient",
     "controls": [
       {
-        "action": "toggle",
-        "label": "Pause mesh"
+        "action": "palette",
+        "label": "Palette"
       },
       {
-        "action": "reset",
-        "label": "Reset phase"
+        "action": "toggle",
+        "label": "Pause mesh"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
+    "tier": "free",
+    "thumb": "full",
     "useCases": [
       "gradient mesh",
-      "blobs",
+      "hero background",
       "pointer"
     ],
-    "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      300,
-      168
-    ]
+    "addedAt": "2026-11"
   },
   "flow-field": {
-    "designSize": [
-      400,
-      472
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -8717,78 +8695,62 @@ INTRX.meta({
     "trigger": "hover",
     "controls": [
       {
-        "action": "toggle",
-        "label": "Pause flow"
+        "action": "vortex",
+        "label": "Add vortex"
       },
       {
         "action": "clear",
-        "label": "Clear vortex"
+        "label": "Clear vortex",
+        "ariaLabel": "Clear pinned vortices"
       },
       {
-        "action": "reset",
-        "label": "Restart"
+        "action": "toggle",
+        "label": "Pause flow"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
+    "tier": "free",
+    "thumb": "full",
     "useCases": [
       "canvas",
       "flow field",
       "particles"
     ],
-    "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "addedAt": "2026-11"
   },
   "starfield-warp": {
-    "designSize": [
-      400,
-      472
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
     },
     "trigger": "hover",
     "controls": [
-      {
-        "action": "toggle",
-        "label": "Pause flight"
-      },
       {
         "action": "warp",
         "label": "Engage warp",
         "ariaLabel": "Engage warp or cruise"
       },
       {
-        "action": "reset",
-        "label": "Restart"
+        "action": "toggle",
+        "label": "Pause flight"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
+    "tier": "free",
+    "thumb": "full",
     "useCases": [
       "canvas",
       "starfield",
-      "perspective"
+      "hero background"
     ],
-    "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "addedAt": "2026-11"
   },
   "conway-life-fade": {
     "designSize": [
@@ -8917,10 +8879,7 @@ INTRX.meta({
     ]
   },
   "fireflies-night": {
-    "designSize": [
-      400,
-      472
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -8928,35 +8887,31 @@ INTRX.meta({
     "trigger": "hover",
     "controls": [
       {
-        "action": "toggle",
-        "label": "Pause swarm"
-      },
-      {
         "action": "summon",
         "label": "Summon"
       },
       {
-        "action": "reset",
-        "label": "Restart"
+        "action": "sync",
+        "label": "Sync blink",
+        "ariaLabel": "Synchronise the blinking"
+      },
+      {
+        "action": "toggle",
+        "label": "Pause swarm"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
+    "tier": "free",
+    "thumb": "full",
     "useCases": [
       "canvas",
       "particles",
-      "idle cursor"
+      "night background"
     ],
-    "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "addedAt": "2026-11"
   },
   "aurora-curtains": {
     "designSize": [
@@ -15855,7 +15810,13 @@ INTRX.meta({
       "overflow": "clip"
     },
     "trigger": "ambient",
-    "controls": [],
+    "controls": [
+      {
+        "action": "burst",
+        "label": "Fire beams",
+        "ariaLabel": "Fire a beam down every lane"
+      }
+    ],
     "a11y": {
       "keyboard": true,
       "reducedMotion": true
@@ -15865,7 +15826,7 @@ INTRX.meta({
     "useCases": [
       "Ambient",
       "beams",
-      "accessible"
+      "hero background"
     ],
     "addedAt": "2026-11"
   },
@@ -16918,20 +16879,25 @@ INTRX.meta({
       "overflow": "clip"
     },
     "trigger": "ambient",
-    "controls": [],
+    "controls": [
+      {
+        "action": "shower",
+        "label": "Meteor shower"
+      }
+    ],
     "a11y": {
       "keyboard": true,
       "reducedMotion": true
     },
     "tier": "free",
     "thumb": "full",
+    "origin": "extension",
+    "isNew": true,
     "useCases": [
       "Ambient",
       "meteors",
-      "accessible"
+      "hero background"
     ],
-    "origin": "extension",
-    "isNew": true,
     "addedAt": "2026-11"
   },
   "fx-background-boxes": {

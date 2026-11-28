@@ -16866,23 +16866,18 @@
     "tags": [
       "canvas",
       "particles",
-      "proximity"
+      "proximity",
+      "network",
+      "background"
     ],
     "useCases": [
       "canvas",
       "particles",
-      "proximity"
+      "network background"
     ],
     "tier": "free",
-    "desc": "A deterministic particle field drifts across a DPR-aware canvas and draws links only below an 86px threshold. Pointer force falls off with distance and can switch between attraction and repulsion without changing the shared simulation clock.",
-    "designSize": [
-      400,
-      472
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A seeded network of glowing nodes drifts across the whole stage and links any two that come within reach, with lines that add up where they cross. A beacon of accent light wanders the field; the pointer takes it over and draws nearby nodes in, or pushes them away in Repel mode.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -16890,34 +16885,30 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/particles-constellation",
-    "thumb": "hero",
-    "module": "js/demos.ambient.particles-constellation.js?v=e9a10177d3",
+    "thumb": "full",
+    "module": "js/demos.ambient.particles-constellation.js?v=5eb043baa1",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/particles-constellation.json?v=ba7824edc8",
+    "sourcePreview": "registry/p/particles-constellation.json?v=882a17487f",
     "assetRefs": {},
     "rootClass": "d-ambient-field-constellation-v4",
     "controls": [
       {
+        "action": "mode",
+        "label": "Repel",
+        "ariaLabel": "Repel nodes instead of attracting them"
+      },
+      {
         "action": "toggle",
         "label": "Pause field"
-      },
-      {
-        "action": "mode",
-        "label": "Mode repel"
-      },
-      {
-        "action": "reset",
-        "label": "Restart"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
     "hint": "Nearby stars link up around the pointer",
-    "sourceName": "Seen on: technology homepages, network products, creative studios, AI tools, and ambient hero backgrounds",
+    "sourceName": "Seen on: technology homepages, network products, creative studios, AI tools and ambient hero backgrounds",
     "isNew": false
   },
   {
@@ -16930,23 +16921,18 @@
     "tags": [
       "gradient mesh",
       "blobs",
-      "pointer"
+      "pointer",
+      "canvas",
+      "background"
     ],
     "useCases": [
       "gradient mesh",
-      "blobs",
+      "hero background",
       "pointer"
     ],
     "tier": "free",
-    "desc": "Five oversized color fields drift on independent sine pairs beneath a soft blend layer. Pointer movement finds the nearest field center and nudges only that blob, preserving the ambient motion rather than dragging the whole background.",
-    "designSize": [
-      400,
-      472
-    ],
-    "thumbDesignSize": [
-      300,
-      168
-    ],
+    "desc": "Six oversized fields of light drift on independent sine pairs and add together on a near-black canvas, so their overlaps run from ember to a warm white core. The pointer nudges only the nearest field. Grain and a vignette finish it as a hero background behind a launch headline.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -16954,30 +16940,29 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/gradient-mesh-drift",
-    "thumb": "hero",
-    "module": "js/demos.ambient.gradient-mesh-drift.js?v=139714c2d4",
+    "thumb": "full",
+    "module": "js/demos.ambient.gradient-mesh-drift.js?v=baa8e1aee1",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/gradient-mesh-drift.json?v=bd45e4b797",
+    "sourcePreview": "registry/p/gradient-mesh-drift.json?v=c6f8c7708c",
     "assetRefs": {},
     "rootClass": "d-ambient-atmosphere-mesh-v4",
     "controls": [
       {
-        "action": "toggle",
-        "label": "Pause mesh"
+        "action": "palette",
+        "label": "Palette"
       },
       {
-        "action": "reset",
-        "label": "Reset phase"
+        "action": "toggle",
+        "label": "Pause mesh"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
     "hint": "Soft colour fields drift and blend",
-    "sourceName": "Seen on: brand heroes, music products, editorial covers, launch pages, and atmospheric product surfaces",
+    "sourceName": "Seen on: brand heroes, music products, editorial covers, launch pages and atmospheric product surfaces",
     "isNew": false
   },
   {
@@ -16990,7 +16975,9 @@
     "tags": [
       "canvas",
       "flow field",
-      "particles"
+      "particles",
+      "curl noise",
+      "background"
     ],
     "useCases": [
       "canvas",
@@ -16998,15 +16985,8 @@
       "particles"
     ],
     "tier": "free",
-    "desc": "A seeded particle stream follows a curl-like trigonometric field. Moving across the canvas installs a localized vortex that bends nearby trails without replacing the underlying flow.",
-    "designSize": [
-      400,
-      472
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Thousands of tracers ride a divergence-free curl-noise field in a river of light across the stage, leaving short trails that add up where the current converges. The pointer stirs a live vortex; Add vortex pins one in place and Clear vortex removes them.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -17014,34 +16994,34 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/flow-field",
-    "thumb": "hero",
-    "module": "js/demos.ambient.flow-field.js?v=5e145626a7",
+    "thumb": "full",
+    "module": "js/demos.ambient.flow-field.js?v=40eb204869",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/flow-field.json?v=dd00ecf438",
+    "sourcePreview": "registry/p/flow-field.json?v=1c822a8fad",
     "assetRefs": {},
     "rootClass": "d-ambient-field-flow-v4",
     "controls": [
       {
-        "action": "toggle",
-        "label": "Pause flow"
+        "action": "vortex",
+        "label": "Add vortex"
       },
       {
         "action": "clear",
-        "label": "Clear vortex"
+        "label": "Clear vortex",
+        "ariaLabel": "Clear pinned vortices"
       },
       {
-        "action": "reset",
-        "label": "Restart"
+        "action": "toggle",
+        "label": "Pause flow"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
     "hint": "Thousands of strokes follow an invisible current",
-    "sourceName": "Seen on: generative identities, science tools, music releases, and atmospheric portfolio heroes",
+    "sourceName": "Seen on: generative identities, science tools, music releases and atmospheric portfolio heroes",
     "isNew": false
   },
   {
@@ -17054,23 +17034,18 @@
     "tags": [
       "canvas",
       "starfield",
-      "perspective"
+      "perspective",
+      "warp",
+      "background"
     ],
     "useCases": [
       "canvas",
       "starfield",
-      "perspective"
+      "hero background"
     ],
     "tier": "free",
-    "desc": "Seeded stars advance through a perspective camera and recycle at the near plane. Hovering eases flight speed upward and lengthens each star into a depth-correct streak.",
-    "designSize": [
-      400,
-      472
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Seeded stars fly through a perspective camera behind a launch headline and recycle at the near plane. Hovering, or Engage warp, eases the flight up to nine times cruise speed: streaks stretch, nearby stars heat toward the accent and the vanishing point blooms. The camera leans gently toward the pointer.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -17078,35 +17053,30 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/starfield-warp",
-    "thumb": "hero",
-    "module": "js/demos.ambient.starfield-warp.js?v=20c3874a96",
+    "thumb": "full",
+    "module": "js/demos.ambient.starfield-warp.js?v=0e32323194",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/starfield-warp.json?v=9a003723d3",
+    "sourcePreview": "registry/p/starfield-warp.json?v=4912210e17",
     "assetRefs": {},
     "rootClass": "d-ambient-field-stars-v4",
     "controls": [
-      {
-        "action": "toggle",
-        "label": "Pause flight"
-      },
       {
         "action": "warp",
         "label": "Engage warp",
         "ariaLabel": "Engage warp or cruise"
       },
       {
-        "action": "reset",
-        "label": "Restart"
+        "action": "toggle",
+        "label": "Pause flight"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
     "hint": "Stars stretch into streaks as warp engages",
-    "sourceName": "Seen on: launch countdowns, sci-fi products, immersive intros, and playful 404 pages",
+    "sourceName": "Seen on: launch countdowns, sci-fi products, immersive intros and playful 404 pages",
     "isNew": false
   },
   {
@@ -17313,23 +17283,18 @@
     "tags": [
       "canvas",
       "particles",
-      "idle cursor"
+      "idle cursor",
+      "synchrony",
+      "background"
     ],
     "useCases": [
       "canvas",
       "particles",
-      "idle cursor"
+      "night background"
     ],
     "tier": "free",
-    "desc": "Seeded fireflies wander with individual phase noise and pulsing light. A stationary pointer becomes an attractor only after an idle delay, so exploration stays loose before the swarm gathers.",
-    "designSize": [
-      400,
-      472
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Seeded fireflies wander a night meadow in three depths, each flashing on its own rhythm and leaving a short long-exposure trail. Park the pointer and, after a moment, the swarm gathers around it. Sync blink couples their rhythms until the whole field flashes together, like the synchronous fireflies of the Smoky Mountains.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -17337,34 +17302,34 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/fireflies-night",
-    "thumb": "hero",
-    "module": "js/demos.ambient.fireflies-night.js?v=f3c2ff63bb",
+    "thumb": "full",
+    "module": "js/demos.ambient.fireflies-night.js?v=3e695544a0",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/fireflies-night.json?v=7057dbaef8",
+    "sourcePreview": "registry/p/fireflies-night.json?v=97eea98dd1",
     "assetRefs": {},
     "rootClass": "d-ambient-field-fireflies-v4",
     "controls": [
-      {
-        "action": "toggle",
-        "label": "Pause swarm"
-      },
       {
         "action": "summon",
         "label": "Summon"
       },
       {
-        "action": "reset",
-        "label": "Restart"
+        "action": "sync",
+        "label": "Sync blink",
+        "ariaLabel": "Synchronise the blinking"
+      },
+      {
+        "action": "toggle",
+        "label": "Pause swarm"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true,
-      "aria": "application"
+      "reducedMotion": true
     },
     "hint": "Rest the pointer and the swarm gathers",
-    "sourceName": "Seen on: nature brands, wellness stories, festival pages, bedtime products, and quiet portfolio scenes",
+    "sourceName": "Seen on: nature brands, wellness stories, festival pages, bedtime products and quiet portfolio scenes",
     "isNew": false
   },
   {
@@ -30545,17 +30510,18 @@
     "trigger": "ambient",
     "tags": [
       "beams",
-      "native",
-      "accessible",
-      "ambient"
+      "canvas",
+      "sparks",
+      "ambient",
+      "background"
     ],
     "useCases": [
       "Ambient",
       "beams",
-      "accessible"
+      "hero background"
     ],
     "tier": "free",
-    "desc": "Seeded beams fall along seven grid lines. Each impact emits twelve ballistic sparks and a floor flare; the complete deterministic schedule remains available through suspension and Canvas recovery.",
+    "desc": "Beams of light fall down the lanes of a fine grid on a seeded schedule. Each one strikes the floor in a flare and twelve ballistic sparks that arc, fall and leave short trails, behind a launch headline. Click a lane to fire it, or Fire beams to send one down every lane.",
     "designSize": "bleed",
     "stage": {
       "theme": "dark",
@@ -30565,29 +30531,25 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/fx-beam-grid",
     "thumb": "full",
-    "module": "js/demos.fx.fx-beam-grid.js?v=7dc12ae94d",
+    "module": "js/demos.fx.fx-beam-grid.js?v=54a9af7808",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/fx-beam-grid.json?v=74d043fcc2",
-    "assetRefs": {
-      "new-fx-fx-art-3": "assets/components/fx-new/fx-art-3.svg",
-      "new-fx-fx-art-10": "assets/components/fx-new/fx-art-10.svg",
-      "new-fx-fx-art-11": "assets/components/fx-new/fx-art-11.svg",
-      "new-fx-fx-art-12": "assets/components/fx-new/fx-art-12.svg",
-      "new-fx-fx-art-13": "assets/components/fx-new/fx-art-13.svg",
-      "new-fx-fx-art-14": "assets/components/fx-new/fx-art-14.svg",
-      "new-fx-fx-art-15": "assets/components/fx-new/fx-art-15.svg",
-      "new-fx-fx-art-16": "assets/components/fx-new/fx-art-16.svg",
-      "new-fx-fx-art-17": "assets/components/fx-new/fx-art-17.svg"
-    },
+    "sourcePreview": "registry/p/fx-beam-grid.json?v=8dd6e7bf91",
+    "assetRefs": {},
     "rootClass": "d-new-fx-beams",
-    "controls": [],
+    "controls": [
+      {
+        "action": "burst",
+        "label": "Fire beams",
+        "ariaLabel": "Fire a beam down every lane"
+      }
+    ],
     "a11y": {
       "keyboard": true,
       "reducedMotion": true
     },
     "hint": "Beams fall and burst on the floor",
-    "sourceName": "Seen on: Aceternity Background Beams With Collision pattern",
+    "sourceName": "Seen on: developer-tool launch heroes, CI and deploy products, event pages and changelog headers",
     "isNew": true
   },
   {
@@ -32662,18 +32624,18 @@
     "trigger": "ambient",
     "tags": [
       "meteors",
-      "extension",
-      "native",
-      "accessible",
-      "ambient"
+      "canvas",
+      "night sky",
+      "ambient",
+      "background"
     ],
     "useCases": [
       "Ambient",
       "meteors",
-      "accessible"
+      "hero background"
     ],
     "tier": "free",
-    "desc": "Seeded meteors streak diagonally across the composition at reproducible random intervals. Every event has a complete head, gradient tail and finite retirement time.",
+    "desc": "Seeded meteors fall from a single radiant across a night sky of dust and a warm horizon, each with a glowing head, a tapered tail and a brief afterglow. Every so often a bolide lights the sky. Meteor shower releases a burst of fourteen.",
     "designSize": "bleed",
     "stage": {
       "theme": "dark",
@@ -32683,25 +32645,24 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/fx-meteors",
     "thumb": "full",
-    "module": "js/demos.fxext.fx-meteors.js?v=f5cba9096a",
+    "module": "js/demos.fxext.fx-meteors.js?v=0a83c1de9e",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/fx-meteors.json?v=3f0d94a5bb",
-    "assetRefs": {
-      "svg-fx-ext-18": "assets/components/fx-ext/fx-ext-18.svg",
-      "svg-fx-ext-19": "assets/components/fx-ext/fx-ext-19.svg",
-      "svg-fx-ext-20": "assets/components/fx-ext/fx-ext-20.svg",
-      "svg-fx-ext-21": "assets/components/fx-ext/fx-ext-21.svg",
-      "svg-fx-ext-22": "assets/components/fx-ext/fx-ext-22.svg"
-    },
+    "sourcePreview": "registry/p/fx-meteors.json?v=42ce5a124e",
+    "assetRefs": {},
     "rootClass": "d-ext-fx-meteors",
-    "controls": [],
+    "controls": [
+      {
+        "action": "shower",
+        "label": "Meteor shower"
+      }
+    ],
     "a11y": {
       "keyboard": true,
       "reducedMotion": true
     },
     "hint": "Meteors streak across the card at regular intervals",
-    "sourceName": "Seen on: Aceternity Meteors and Shooting Stars patterns",
+    "sourceName": "Seen on: launch heroes, night-mode landing pages, astronomy apps and event countdowns",
     "isNew": true
   },
   {
