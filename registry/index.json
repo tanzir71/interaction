@@ -9357,25 +9357,20 @@
     "collections": [],
     "trigger": "hover",
     "tags": [
-      "canvas",
-      "metaballs",
-      "threshold field"
+      "webgl",
+      "heightfield",
+      "magnet",
+      "glossy",
+      "hover"
     ],
     "useCases": [
-      "canvas",
-      "metaballs",
-      "threshold field"
+      "webgl",
+      "heightfield",
+      "magnet"
     ],
     "tier": "free",
-    "desc": "Spikes rise toward the pointer like ferrofluid",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A puddle of ferrofluid on a dark table under a magnet that follows the pointer. Where the field passes the critical strength the mirror-black surface breaks into a hexagonal lattice of spikes that spring up, overshoot and settle; studio reflections and a warm rim light trace every spike.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -9383,8 +9378,8 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/ferrofluid-dots",
-    "thumb": "hero",
-    "module": "js/demos.liquid.ferrofluid-dots.js?v=4e21bd80fc",
+    "thumb": "full",
+    "module": "js/demos.liquid.ferrofluid-dots.js?v=300c3ffc35",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
     "sourcePreview": "registry/p/ferrofluid-dots.json?v=fa573c7e6b",
@@ -9412,7 +9407,7 @@
       "aria": "group"
     },
     "hint": "Spikes rise toward the pointer like ferrofluid",
-    "sourceName": "Seen on: science-led identities, audio visualizers, experimental product pages, and generative brand systems",
+    "sourceName": "Original INTRX effect, written from scratch (WebGL displaced mesh, studio reflections).",
     "isNew": false
   },
   {
@@ -9423,25 +9418,20 @@
     "collections": [],
     "trigger": "drag",
     "tags": [
-      "canvas",
+      "webgl",
       "wave equation",
-      "two buffer"
+      "refraction",
+      "caustics",
+      "drag"
     ],
     "useCases": [
-      "canvas",
+      "webgl",
       "wave equation",
-      "two buffer"
+      "refraction"
     ],
     "tier": "free",
-    "desc": "Draw a wake across the surface; click to splash",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Shallow water over rippled black sand in a low evening sun. Drag to draw a wake and click to splash: a damped wave equation bends the photograph of the sand beneath the surface, focuses warm caustic lines on it and catches sun glints on every ring.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -9449,17 +9439,13 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/water-ripple-2d",
-    "thumb": "hero",
-    "module": "js/demos.liquid.water-ripple-2d.js?v=f515d5c068",
+    "thumb": "full",
+    "module": "js/demos.liquid.water-ripple-2d.js?v=8cdab5487c",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/water-ripple-2d.json?v=d9bbd6be76",
+    "sourcePreview": "registry/p/water-ripple-2d.json?v=19bbbc60fc",
     "assetRefs": {
-      "liquid-water-ring-1": "assets/components/liquid-water-ring-1.svg",
-      "liquid-water-ring-2": "assets/components/liquid-water-ring-2.svg",
-      "liquid-water-ring-3": "assets/components/liquid-water-ring-3.svg",
-      "liquid-water-ring-4": "assets/components/liquid-water-ring-4.svg",
-      "liquid-water-center": "assets/components/liquid-water-center.svg"
+      "photo-forestDark": "assets/images/forestDark-800.webp"
     },
     "rootClass": "d-water",
     "controls": [
@@ -9483,8 +9469,24 @@
       "aria": "group"
     },
     "hint": "Draw a wake across the surface; click to splash",
-    "sourceName": "Seen on: immersive landing pages, spa and hospitality sites, album experiences, and generative backgrounds",
-    "isNew": false
+    "sourceName": "Original INTRX effect, written from scratch (CPU wave equation, WebGL refraction and caustics). Photograph: black sand by Adrien Olichon on Unsplash.",
+    "isNew": false,
+    "photoCredits": [
+      {
+        "key": "forestDark",
+        "asset": "photo-forestDark",
+        "photoId": "uSM0tpDAF00",
+        "imageId": "photo-1550684376-d9a6fc224981",
+        "photographer": "Adrien Olichon",
+        "url": "https://unsplash.com/photos/black-sand-uSM0tpDAF00",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      }
+    ],
+    "fullAssetRefs": {
+      "photo-forestDark": "assets/images/forestDark.webp"
+    }
   },
   {
     "id": "lava-lamp",
@@ -9494,25 +9496,20 @@
     "collections": [],
     "trigger": "ambient",
     "tags": [
+      "webgl",
       "metaballs",
-      "blur contrast",
-      "organic motion"
+      "glass",
+      "thermal",
+      "ambient"
     ],
     "useCases": [
+      "webgl",
       "metaballs",
-      "blur contrast",
-      "organic motion"
+      "glass"
     ],
     "tier": "free",
-    "desc": "Warm bodies rise, merge and sink",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A lava lamp on a table, lit from inside. Wax heats at the bulb, rises through the tapered glass, merges with other blobs and sinks again as it cools. Glass highlights, the brushed cap and base, the wax glow and the light the lamp throws on the wall and table are shaded in one WebGL pass.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -9520,15 +9517,12 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/lava-lamp",
-    "thumb": "hero",
-    "module": "js/demos.liquid.lava-lamp.js?v=7a5577b42f",
+    "thumb": "full",
+    "module": "js/demos.liquid.lava-lamp.js?v=34c371a1a2",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
     "sourcePreview": "registry/p/lava-lamp.json?v=29aa7a5fba",
-    "assetRefs": {
-      "liquid-lava-lamp": "assets/components/liquid-lava-lamp.svg",
-      "liquid-lava-shadow": "assets/components/liquid-lava-shadow.svg"
-    },
+    "assetRefs": {},
     "rootClass": "d-lava",
     "controls": [
       {
@@ -9551,7 +9545,7 @@
       "aria": "group"
     },
     "hint": "Warm bodies rise, merge and sink",
-    "sourceName": "Seen on: ambient hero sections, music and fashion sites, generative installations, and playful loading states",
+    "sourceName": "Original INTRX effect, written from scratch (WebGL metaballs, analytic glass and metal).",
     "isNew": false
   },
   {
@@ -9654,25 +9648,20 @@
     "collections": [],
     "trigger": "hover",
     "tags": [
-      "canvas",
-      "text smear",
-      "pointer heat"
+      "webgl",
+      "liquid type",
+      "pointer heat",
+      "metaballs",
+      "hover"
     ],
     "useCases": [
-      "canvas",
-      "text smear",
+      "webgl",
+      "liquid type",
       "pointer heat"
     ],
     "tier": "free",
-    "desc": "Letters soften and drip under the pointer",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "The word Heatwave cast in dark glossy metal. Pointer heat lights the letters from inside through red to orange to a pale core, softens them so they sag, and feeds drips that hang from the baseline, pinch off into drops and gather in a glowing pool on the shelf.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -9680,8 +9669,8 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/melt-drip-text",
-    "thumb": "hero",
-    "module": "js/demos.liquid.melt-drip-text.js?v=6e72c11c9f",
+    "thumb": "full",
+    "module": "js/demos.liquid.melt-drip-text.js?v=90d2c17bfa",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
     "sourcePreview": "registry/p/melt-drip-text.json?v=405e0612c0",
@@ -9708,7 +9697,7 @@
       "aria": "group"
     },
     "hint": "Letters soften and drip under the pointer",
-    "sourceName": "Seen on: music campaigns, fashion editorials, horror titles, and experimental typography studies",
+    "sourceName": "Original INTRX effect, written from scratch (WebGL density field, CPU heat and drips).",
     "isNew": false
   },
   {
@@ -9721,23 +9710,18 @@
     "tags": [
       "canvas",
       "curl noise",
-      "particles"
+      "streaklines",
+      "additive",
+      "hover"
     ],
     "useCases": [
       "canvas",
       "curl noise",
-      "particles"
+      "streaklines"
     ],
     "tier": "free",
-    "desc": "The plume splits around the pointer and curls",
-    "designSize": [
-      400,
-      340
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A stick of incense in a stone dish, its ember glowing. Smoke leaves the tip as a straight thread, then breaks into soft curling filaments that widen and fade as they rise, lit warm from the right. The pointer parts the plume and stirs it into curls; a breeze leans it over.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -9745,14 +9729,12 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/smoke-wisps",
-    "thumb": "hero",
-    "module": "js/demos.liquid.smoke-wisps.js?v=0cf3c521d0",
+    "thumb": "full",
+    "module": "js/demos.liquid.smoke-wisps.js?v=53ed626769",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/smoke-wisps.json?v=c052fbee31",
-    "assetRefs": {
-      "photo-smoke": "assets/images/smoke-800.webp"
-    },
+    "sourcePreview": "registry/p/smoke-wisps.json?v=629fd7774e",
+    "assetRefs": {},
     "rootClass": "d-smoke-v4",
     "controls": [
       {
@@ -9775,24 +9757,8 @@
       "aria": "group"
     },
     "hint": "The plume splits around the pointer and curls",
-    "sourceName": "Seen on: atmospheric product pages, fragrance campaigns, music visuals, and cinematic backgrounds",
-    "isNew": false,
-    "photoCredits": [
-      {
-        "key": "smoke",
-        "asset": "photo-smoke",
-        "photoId": "l9H7FkGjpAE",
-        "imageId": "photo-1505836684283-b127e3a2495e",
-        "photographer": "Daniele Levis Pelusi",
-        "url": "https://unsplash.com/photos/gray-smoke-digital-wallpaper-l9H7FkGjpAE",
-        "license": "Unsplash License",
-        "licenseUrl": "https://unsplash.com/license",
-        "verifiedAt": "2026-11-28"
-      }
-    ],
-    "fullAssetRefs": {
-      "photo-smoke": "assets/images/smoke.webp"
-    }
+    "sourceName": "Original INTRX effect, written from scratch (Canvas 2D streaklines on a curl field).",
+    "isNew": false
   },
   {
     "id": "bubble-float-pop",

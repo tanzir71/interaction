@@ -4751,10 +4751,7 @@ INTRX.meta({
     ]
   },
   "ferrofluid-dots": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -4782,23 +4779,16 @@ INTRX.meta({
       "aria": "group"
     },
     "useCases": [
-      "canvas",
-      "metaballs",
-      "threshold field"
+      "webgl",
+      "heightfield",
+      "magnet"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "water-ripple-2d": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -4825,23 +4815,16 @@ INTRX.meta({
       "aria": "group"
     },
     "useCases": [
-      "canvas",
+      "webgl",
       "wave equation",
-      "two buffer"
+      "refraction"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "lava-lamp": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -4868,17 +4851,13 @@ INTRX.meta({
       "aria": "group"
     },
     "useCases": [
+      "webgl",
       "metaballs",
-      "blur contrast",
-      "organic motion"
+      "glass"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "ink-bleed-reveal": {
     "designSize": [
@@ -4919,10 +4898,7 @@ INTRX.meta({
     ]
   },
   "melt-drip-text": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -4949,23 +4925,16 @@ INTRX.meta({
       "aria": "group"
     },
     "useCases": [
-      "canvas",
-      "text smear",
+      "webgl",
+      "liquid type",
       "pointer heat"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "smoke-wisps": {
-    "designSize": [
-      400,
-      340
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -4994,15 +4963,11 @@ INTRX.meta({
     "useCases": [
       "canvas",
       "curl noise",
-      "particles"
+      "streaklines"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "bubble-float-pop": {
     "designSize": [
