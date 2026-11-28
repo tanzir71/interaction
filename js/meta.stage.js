@@ -841,8 +841,8 @@ INTRX.meta({
   },
   "cursor-particle-emitter": {
     "designSize": [
-      400,
-      320
+      720,
+      420
     ],
     "stage": {
       "theme": "dark",
@@ -873,8 +873,8 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "cursor-elastic-line": {
@@ -1107,8 +1107,8 @@ INTRX.meta({
   },
   "cursor-eyes-follow": {
     "designSize": [
-      400,
-      320
+      680,
+      420
     ],
     "stage": {
       "theme": "dark",
@@ -1139,14 +1139,14 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "cursor-liquid-metaball": {
     "designSize": [
-      400,
-      320
+      720,
+      420
     ],
     "stage": {
       "theme": "dark",
@@ -1177,8 +1177,8 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "cursor-rope-trail": {
@@ -1335,8 +1335,8 @@ INTRX.meta({
   },
   "cursor-emoji-rain": {
     "designSize": [
-      400,
-      320
+      640,
+      420
     ],
     "stage": {
       "theme": "dark",
@@ -1367,8 +1367,8 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "cursor-magnetic-grid-lines": {
@@ -1563,8 +1563,8 @@ INTRX.meta({
   },
   "custom-cursor": {
     "designSize": [
-      400,
-      320
+      760,
+      440
     ],
     "stage": {
       "theme": "dark",
@@ -1594,8 +1594,8 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "magnetic-button": {
@@ -4405,8 +4405,8 @@ INTRX.meta({
   },
   "chain-links": {
     "designSize": [
-      400,
-      320
+      600,
+      420
     ],
     "stage": {
       "theme": "dark",
@@ -4437,8 +4437,8 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "gravity-drop-icons": {
@@ -4524,8 +4524,8 @@ INTRX.meta({
   },
   "soft-body-blob": {
     "designSize": [
-      400,
-      320
+      640,
+      420
     ],
     "stage": {
       "theme": "dark",
@@ -4556,14 +4556,14 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "cloth-flag": {
     "designSize": [
-      400,
-      320
+      720,
+      420
     ],
     "stage": {
       "theme": "dark",
@@ -4594,8 +4594,8 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "wrecking-ball-text": {
