@@ -18575,19 +18575,26 @@
     "trigger": "press",
     "tags": [
       "radial",
-      "menu",
+      "pie menu",
+      "marking menu",
+      "design tool",
+      "canvas",
       "press and hold"
     ],
     "useCases": [
       "radial menu",
-      "hold",
-      "polar selection"
+      "pie menu",
+      "design tool"
     ],
     "tier": "free",
-    "desc": "Hold the center, sweep into one of six sectors and release to choose. Keyboard users can open the same commands and move through them with arrows.",
+    "desc": "A pie menu for a design canvas. Press anywhere and the eight tools open in a ring around the pointer; drag toward a sector to light it and release to switch tool, or click without moving to keep the ring open. The hub names the tool under the pointer with its shortcut, and the keyboard rotates through the same ring.",
     "designSize": [
-      200,
-      160
+      680,
+      440
+    ],
+    "thumbDesignSize": [
+      324,
+      168
     ],
     "stage": {
       "theme": "dark",
@@ -18597,19 +18604,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/radial-menu",
     "thumb": "hero",
-    "module": "js/demos.layout.radial-menu.js?v=0f96bf3915",
+    "module": "js/demos.layout.radial-menu.js?v=9fd0bd58bc",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/radial-menu.json?v=71cb53c60e",
-    "assetRefs": {
-      "layout-radial-image": "assets/components/layout-radial-image.svg",
-      "layout-radial-mic": "assets/components/layout-radial-mic.svg",
-      "layout-radial-file": "assets/components/layout-radial-file.svg",
-      "layout-radial-link": "assets/components/layout-radial-link.svg",
-      "layout-radial-calendar": "assets/components/layout-radial-calendar.svg",
-      "layout-radial-upload": "assets/components/layout-radial-upload.svg",
-      "layout-radial-plus": "assets/components/layout-radial-plus.svg"
-    },
+    "sourcePreview": "registry/p/radial-menu.json?v=0180b3b26c",
+    "assetRefs": {},
     "rootClass": "d-radial-demo",
     "controls": [
       {
@@ -18627,7 +18626,7 @@
       "aria": "menu"
     },
     "hint": "Hold, sweep to an option, release to pick",
-    "sourceName": "Pattern family: marking menus and radial insertion controls",
+    "sourceName": "Pattern family: marking menus in Maya and Blender, radial tool wheels in Procreate and game UIs",
     "isNew": false
   },
   {
@@ -24164,23 +24163,26 @@
     "collections": [],
     "trigger": "press",
     "tags": [
-      "page slide",
-      "curtain",
-      "navigation"
+      "page transition",
+      "shared element",
+      "navigation",
+      "inbox",
+      "FLIP"
     ],
     "useCases": [
-      "columns",
+      "page transition",
+      "shared element",
       "navigation"
     ],
     "tier": "free",
-    "desc": "A four-page local navigator uses mirrored 350ms page slides and a narrow curtain. Rapid navigation retargets from the displayed screen while the persistent frame stays in place.",
+    "desc": "A mail app moves from its inbox to a message and back. The sender’s avatar, name and subject travel from the row into the message header as shared elements while the list recedes and the message body arrives in a short stagger. Up and down step between messages with a lateral slide, and opening a message marks it read.",
     "designSize": [
-      240,
-      212
+      372,
+      448
     ],
     "thumbDesignSize": [
-      220,
-      156
+      324,
+      168
     ],
     "stage": {
       "theme": "dark",
@@ -24190,10 +24192,10 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/page-transition",
     "thumb": "hero",
-    "module": "registry/m/page-transition.js?v=5ff0cb6283",
+    "module": "registry/m/page-transition.js?v=ad77cdb696",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/page-transition.json?v=b3b36a97be",
+    "sourcePreview": "registry/p/page-transition.json?v=c76f1e4f68",
     "assetRefs": {},
     "rootClass": "d-curtain",
     "controls": [
@@ -24212,7 +24214,7 @@
       "aria": "region"
     },
     "hint": "A curtain wipes from one route to the next",
-    "sourceName": "Pattern family: directional route transitions",
+    "sourceName": "Pattern family: list-to-detail shared element transitions in iOS Mail, Superhuman and Material container transforms",
     "isNew": false
   },
   {
@@ -29224,19 +29226,23 @@
     "tags": [
       "micro",
       "stars",
-      "native",
-      "accessible"
+      "rating",
+      "review",
+      "half star",
+      "slider",
+      "accessible",
+      "hover"
     ],
     "useCases": [
-      "Buttons & Micro",
-      "stars",
-      "accessible feedback"
+      "star rating",
+      "review",
+      "half-star slider"
     ],
     "tier": "free",
-    "desc": "Preview five supplied stars in half steps, then commit a rating with a short pop and eight sparks. Arrow keys adjust by half a star.",
+    "desc": "The ratings card of a notes app in an app store. Hovering the five stars previews a half-star value in a lighter tone with its word; clicking commits it in orange with a staggered spring pop and a ring of sparks, the total ticks from 12,408 to 12,409 and your bucket in the distribution lights up. Arrow keys move in half steps.",
     "designSize": [
-      400,
-      400
+      480,
+      316
     ],
     "thumbDesignSize": [
       324,
@@ -29250,15 +29256,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/micro-star-rating",
     "thumb": "hero",
-    "module": "js/demos.micro.micro-star-rating.js?v=620e0f780b",
+    "module": "js/demos.micro.micro-star-rating.js?v=acbdab6409",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/micro-star-rating.json?v=1fc0bcfffd",
-    "assetRefs": {
-      "new-micro-star-outline": "assets/components/micro-new/star-outline.svg",
-      "new-micro-star-fill": "assets/components/micro-new/star-fill.svg",
-      "new-micro-star-half": "assets/components/micro-new/star-half.svg"
-    },
+    "sourcePreview": "registry/p/micro-star-rating.json?v=22439b2d00",
+    "assetRefs": {},
     "rootClass": "d-new-micro-stars",
     "controls": [],
     "a11y": {
@@ -29266,7 +29268,7 @@
       "reducedMotion": true
     },
     "hint": "Preview half stars; click to pop the choice",
-    "sourceName": "Seen on: ReverseUI Star Rating",
+    "sourceName": "Pattern family: half-star review controls in the App Store, Google Play and Goodreads",
     "isNew": true
   },
   {
@@ -31201,21 +31203,25 @@
     "trigger": "press",
     "tags": [
       "stateful",
+      "upload",
+      "progress",
+      "async",
+      "error",
+      "retry",
       "micro",
       "accessible",
-      "extension",
       "press"
     ],
     "useCases": [
-      "Buttons & Micro",
-      "stateful",
-      "accessible"
+      "upload button",
+      "async progress",
+      "error and retry"
     ],
     "tier": "free",
-    "desc": "Save changes through idle, loading, success and error states. The label and width respond to each state, and completed feedback returns to idle after its full hold.",
+    "desc": "A send-files button that carries a whole async job: three files upload with a live fill and percentage, the connection drops on the last file and the button turns into a retry, the retry resumes where it stopped, a processing sheen runs, and the finished state draws a check and reveals the receipt link.",
     "designSize": [
       480,
-      320
+      300
     ],
     "thumbDesignSize": [
       324,
@@ -31229,13 +31235,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/micro-stateful-button",
     "thumb": "hero",
-    "module": "js/demos.microext.micro-stateful-button.js?v=ebbdad37ec",
+    "module": "js/demos.microext.micro-stateful-button.js?v=2c30204f94",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/micro-stateful-button.json?v=ae013ba96b",
-    "assetRefs": {
-      "micro-ext-micro-ext-0": "assets/components/micro-ext/micro-ext-0.svg"
-    },
+    "sourcePreview": "registry/p/micro-stateful-button.json?v=3d329afa85",
+    "assetRefs": {},
     "rootClass": "d-ext-micro-stateful",
     "controls": [
       {
@@ -31248,7 +31252,7 @@
       "reducedMotion": true
     },
     "hint": "Label gives way to a spinner, then success",
-    "sourceName": "Seen on: Aceternity Stateful Button patterns",
+    "sourceName": "Pattern family: multi-step upload buttons in Dropbox Transfer, WeTransfer and Linear attachments",
     "isNew": true
   },
   {
@@ -32756,20 +32760,22 @@
     "trigger": "press",
     "tags": [
       "bloom",
-      "extension",
+      "floating action button",
+      "speed dial",
+      "create menu",
       "accessible",
       "press"
     ],
     "useCases": [
-      "Layout & UI",
-      "bloom",
-      "accessible"
+      "bloom menu",
+      "floating action button",
+      "create menu"
     ],
     "tier": "free",
-    "desc": "Five actions bloom along an arc from their trigger with a short stagger and spin. Keyboard navigation follows the arc; Escape returns to the trigger.",
+    "desc": "A composer button in the corner of a file list blooms into four labelled create actions along a quarter arc: New doc, Upload file, Record audio and Scan document. The plus turns into a close mark, the list dims behind a scrim, and the chosen action drops a new file into the list.",
     "designSize": [
-      640,
-      520
+      520,
+      440
     ],
     "thumbDesignSize": [
       324,
@@ -32783,24 +32789,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/ui-bloom-menu",
     "thumb": "hero",
-    "module": "js/demos.layoutext.ui-bloom-menu.js?v=f1e19c1468",
+    "module": "js/demos.layoutext.ui-bloom-menu.js?v=7d03e8cd18",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/ui-bloom-menu.json?v=53a865740c",
-    "assetRefs": {
-      "svg-layout-ext-0": "assets/components/layout-ext/layout-ext-0.svg",
-      "svg-layout-ext-1": "assets/components/layout-ext/layout-ext-1.svg",
-      "svg-layout-ext-2": "assets/components/layout-ext/layout-ext-2.svg",
-      "svg-layout-ext-3": "assets/components/layout-ext/layout-ext-3.svg",
-      "svg-layout-ext-4": "assets/components/layout-ext/layout-ext-4.svg",
-      "svg-layout-ext-5": "assets/components/layout-ext/layout-ext-5.svg",
-      "svg-layout-ext-6": "assets/components/layout-ext/layout-ext-6.svg",
-      "svg-layout-ext-7": "assets/components/layout-ext/layout-ext-7.svg",
-      "svg-layout-ext-8": "assets/components/layout-ext/layout-ext-8.svg",
-      "svg-layout-ext-9": "assets/components/layout-ext/layout-ext-9.svg",
-      "svg-layout-ext-10": "assets/components/layout-ext/layout-ext-10.svg",
-      "svg-layout-ext-11": "assets/components/layout-ext/layout-ext-11.svg"
-    },
+    "sourcePreview": "registry/p/ui-bloom-menu.json?v=6195570690",
+    "assetRefs": {},
     "rootClass": "d-ext-ui-bloom",
     "controls": [],
     "a11y": {
@@ -32808,7 +32801,7 @@
       "reducedMotion": true
     },
     "hint": "Items bloom along an arc with a staggered spin",
-    "sourceName": "Seen on: beUI Bloom Menu pattern",
+    "sourceName": "Pattern family: floating action button speed dials in Google Drive, Notion mobile and Material 3",
     "isNew": true
   },
   {
@@ -33259,20 +33252,23 @@
     "trigger": "press",
     "tags": [
       "feedback",
-      "extension",
+      "rating",
+      "survey",
+      "screenshot",
+      "popover",
       "accessible",
       "press"
     ],
     "useCases": [
-      "Layout & UI",
-      "feedback",
-      "accessible"
+      "feedback widget",
+      "rating",
+      "screenshot"
     ],
     "tier": "free",
-    "desc": "Open a rating and note, choose one of five stars and submit local feedback. The panel folds into a thank-you check while preserving the complete submitted note.",
+    "desc": "An in-product feedback popover on a report export page. Pick one of five faces and the panel grows to a note with the page and version attached as context chips, plus a switch that outlines the area of the page to screenshot. Sending shows a short progress state, then a drawn check and the ticket number.",
     "designSize": [
-      640,
-      520
+      660,
+      456
     ],
     "thumbDesignSize": [
       324,
@@ -33286,14 +33282,11 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/ui-feedback-widget",
     "thumb": "hero",
-    "module": "js/demos.layoutext.ui-feedback-widget.js?v=3ad8ef7461",
+    "module": "js/demos.layoutext.ui-feedback-widget.js?v=62721ae9d5",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/ui-feedback-widget.json?v=76a3590697",
-    "assetRefs": {
-      "svg-layout-ext-31": "assets/components/layout-ext/layout-ext-31.svg",
-      "svg-layout-ext-35": "assets/components/layout-ext/layout-ext-35.svg"
-    },
+    "sourcePreview": "registry/p/ui-feedback-widget.json?v=47421daef4",
+    "assetRefs": {},
     "rootClass": "d-ext-ui-feedback",
     "controls": [],
     "a11y": {
@@ -33301,7 +33294,7 @@
       "reducedMotion": true
     },
     "hint": "The button opens a rating and note; send folds it away",
-    "sourceName": "Seen on: beUI Feedback Widget pattern",
+    "sourceName": "Pattern family: in-app feedback widgets in Vercel, Linear and Hotjar, with Sentry-style screenshot capture",
     "isNew": true
   },
   {
@@ -34418,20 +34411,23 @@
     "trigger": "hover",
     "tags": [
       "text",
-      "extension",
-      "wave",
+      "squiggle",
+      "underline",
+      "link",
+      "editorial",
+      "svg",
       "hover"
     ],
     "useCases": [
-      "Text & Type",
-      "wave",
-      "accessible"
+      "link underline",
+      "editorial",
+      "hover state"
     ],
     "tier": "free",
-    "desc": "Wavelength keeps its ten original glyphs and telling wave. Hover and deliberate input add a seeded SVG turbulence field that flows on the source clock and returns to the exact resting composition.",
+    "desc": "An editorial essay teaser whose links are underlined with hand-drawn SVG squiggles. At rest the line lies almost flat; hovering or focusing a link swells it to full height and sets the wave travelling, and the Ripple action sends a swell down every link on the page.",
     "designSize": [
-      640,
-      520
+      600,
+      360
     ],
     "thumbDesignSize": [
       324,
@@ -34445,10 +34441,10 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/text-squiggle-wave",
     "thumb": "hero",
-    "module": "js/demos.typeext.text-squiggle-wave.js?v=de991f1a4c",
+    "module": "js/demos.typeext.text-squiggle-wave.js?v=23e2556963",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/text-squiggle-wave.json?v=45b8ca9f36",
+    "sourcePreview": "registry/p/text-squiggle-wave.json?v=8978df9e62",
     "assetRefs": {},
     "rootClass": "d-ext-type-wave",
     "controls": [
@@ -34462,7 +34458,7 @@
       "reducedMotion": true
     },
     "hint": "Turbulence ripples through the letters",
-    "sourceName": "Seen on: Aceternity Squiggly Text and Originkit Bloom Wave Text patterns",
+    "sourceName": "Pattern family: hand-drawn squiggle underlines on editorial sites such as The Pudding and Increment",
     "isNew": true
   },
   {
@@ -35954,24 +35950,27 @@
     "trigger": "scroll",
     "tags": [
       "scroll",
-      "extension",
+      "parallax",
       "columns",
-      "scroll"
-    ],
-    "useCases": [
-      "Scroll",
-      "columns",
+      "masonry",
+      "gallery",
+      "photography",
       "accessible"
     ],
+    "useCases": [
+      "parallax gallery",
+      "exhibition",
+      "masonry scroll"
+    ],
     "tier": "free",
-    "desc": "Nine complete photographic works travel through three columns. The outer columns rise while the middle falls; exact native clips and fades remain, while full uses approved v2 photography and actual fractional scroll.",
+    "desc": "An exhibition wall for Low Light, twelve dark abstract photographs in three masonry columns. Scrolling lifts the outer columns at different rates while the middle one falls, the work nearest the centre lights up with an orange edge, and the side panel tracks it by number, title and photographer.",
     "designSize": [
-      640,
-      520
+      760,
+      440
     ],
     "thumbDesignSize": [
-      372,
-      160
+      324,
+      168
     ],
     "stage": {
       "theme": "dark",
@@ -35981,20 +35980,22 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/scroll-parallax-columns",
     "thumb": "hero",
-    "module": "js/demos.scrollext.scroll-parallax-columns.js?v=3c0844d5f6",
+    "module": "js/demos.scrollext.scroll-parallax-columns.js?v=82eb6d3378",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/scroll-parallax-columns.json?v=3d5962e89c",
+    "sourcePreview": "registry/p/scroll-parallax-columns.json?v=77f007be6f",
     "assetRefs": {
-      "photo-cityTeal": "assets/images/cityTeal-800.webp",
-      "photo-dusk": "assets/images/dusk-800.webp",
-      "photo-silk": "assets/images/silk-800.webp",
-      "photo-aurora": "assets/images/aurora-800.webp",
-      "photo-ocean": "assets/images/ocean-800.webp",
-      "photo-embers": "assets/images/embers-800.webp",
-      "photo-forestBlue": "assets/images/forestBlue-800.webp",
-      "photo-chrome": "assets/images/chrome-800.webp",
-      "photo-milkyway": "assets/images/milkyway-800.webp",
+      "photo-archGrid": "assets/images/archGrid-800.webp",
+      "photo-fire": "assets/images/fire-800.webp",
+      "photo-smoke": "assets/images/smoke-800.webp",
+      "photo-rain": "assets/images/rain-800.webp",
+      "photo-interiorDark": "assets/images/interiorDark-800.webp",
+      "photo-trails": "assets/images/trails-800.webp",
+      "photo-sea": "assets/images/sea-800.webp",
+      "photo-magnolia": "assets/images/magnolia-800.webp",
+      "photo-roses": "assets/images/roses-800.webp",
+      "photo-fluidBlue": "assets/images/fluidBlue-800.webp",
+      "photo-cityNight": "assets/images/cityNight-800.webp",
       "photo-forestDark": "assets/images/forestDark-800.webp"
     },
     "rootClass": "d-ext-scroll-columns",
@@ -36009,104 +36010,126 @@
       "reducedMotion": true
     },
     "hint": "Outer columns rise while the middle one falls",
-    "sourceName": "Seen on: Aceternity Parallax Scroll pattern family",
+    "sourceName": "Pattern family: counter-scrolling gallery columns on studio and museum sites, such as the Locomotive and Cuberto portfolios",
     "isNew": true,
     "photoCredits": [
       {
-        "key": "cityTeal",
-        "asset": "photo-cityTeal",
-        "photoId": "qqyUN78RmgI",
-        "imageId": "photo-1688494930045-328d0f95efe9",
-        "photographer": "Martin Martz",
-        "url": "https://unsplash.com/photos/a-black-and-orange-abstract-background-with-curves-qqyUN78RmgI",
+        "key": "archGrid",
+        "asset": "photo-archGrid",
+        "photoId": "Oskm8uY1Et0",
+        "imageId": "photo-1749090445096-5e5ff72c644e",
+        "photographer": "Victoria Wang",
+        "url": "https://unsplash.com/photos/abstract-architecture-showcased-in-stark-monochrome-Oskm8uY1Et0",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       },
       {
-        "key": "dusk",
-        "asset": "photo-dusk",
-        "photoId": "MnRFsBP581U",
-        "imageId": "photo-1761845086689-e90380bac227",
-        "photographer": "Andrey Strizhkov",
-        "url": "https://unsplash.com/photos/abstract-swirls-of-dark-smoke-with-glowing-red-embers-MnRFsBP581U",
-        "license": "Unsplash License",
-        "licenseUrl": "https://unsplash.com/license",
-        "verifiedAt": "2026-11-28"
-      },
-      {
-        "key": "silk",
-        "asset": "photo-silk",
-        "photoId": "v7xw4p7KdFQ",
-        "imageId": "photo-1637750586228-179a1a7aef84",
-        "photographer": "Ryunosuke Kikuno",
-        "url": "https://unsplash.com/photos/a-black-background-that-is-very-shiny-v7xw4p7KdFQ",
-        "license": "Unsplash License",
-        "licenseUrl": "https://unsplash.com/license",
-        "verifiedAt": "2026-11-28"
-      },
-      {
-        "key": "aurora",
-        "asset": "photo-aurora",
-        "photoId": "pIeiJFp59BU",
-        "imageId": "photo-1624475817899-44311a611946",
-        "photographer": "Marek Piwnicki",
-        "url": "https://unsplash.com/photos/orange-and-black-light-streaks-pIeiJFp59BU",
-        "license": "Unsplash License",
-        "licenseUrl": "https://unsplash.com/license",
-        "verifiedAt": "2026-11-28"
-      },
-      {
-        "key": "ocean",
-        "asset": "photo-ocean",
-        "photoId": "_GH9LwhlSO4",
-        "imageId": "photo-1545486332-9e0999c535b2",
-        "photographer": "Adrien Olichon",
-        "url": "https://unsplash.com/photos/a-black-and-white-photo-of-water-and-sand-_GH9LwhlSO4",
-        "license": "Unsplash License",
-        "licenseUrl": "https://unsplash.com/license",
-        "verifiedAt": "2026-11-28"
-      },
-      {
-        "key": "embers",
-        "asset": "photo-embers",
-        "photoId": "EdULlCRj-x0",
-        "imageId": "photo-1605478361938-2e562284e3d9",
+        "key": "fire",
+        "asset": "photo-fire",
+        "photoId": "kNx8H8ScHDk",
+        "imageId": "photo-1561211950-8b1eb6114d6a",
         "photographer": "Pawel Czerwinski",
-        "url": "https://unsplash.com/photos/brown-and-black-abstract-painting-EdULlCRj-x0",
+        "url": "https://unsplash.com/photos/orange-and-black-fluid-abstract-painting-kNx8H8ScHDk",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       },
       {
-        "key": "forestBlue",
-        "asset": "photo-forestBlue",
-        "photoId": "7W3X1dAuKqg",
-        "imageId": "photo-1668455199701-284281127a87",
-        "photographer": "Milad Fakurian",
-        "url": "https://unsplash.com/photos/dark-metallic-curved-abstract-shapes-7W3X1dAuKqg",
+        "key": "smoke",
+        "asset": "photo-smoke",
+        "photoId": "l9H7FkGjpAE",
+        "imageId": "photo-1505836684283-b127e3a2495e",
+        "photographer": "Daniele Levis Pelusi",
+        "url": "https://unsplash.com/photos/gray-smoke-digital-wallpaper-l9H7FkGjpAE",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       },
       {
-        "key": "chrome",
-        "asset": "photo-chrome",
-        "photoId": "7Wjmy3m6Nlo",
-        "imageId": "photo-1634648852208-fc7e55a15751",
-        "photographer": "Milad Fakurian",
-        "url": "https://unsplash.com/photos/a-black-and-white-photo-of-a-wavy-background-7Wjmy3m6Nlo",
+        "key": "rain",
+        "asset": "photo-rain",
+        "photoId": "zgA8aaDng5w",
+        "imageId": "photo-1698067929252-5821e0c4b874",
+        "photographer": "Heather Green",
+        "url": "https://unsplash.com/photos/a-piece-of-black-paper-that-has-been-wrinkled-zgA8aaDng5w",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       },
       {
-        "key": "milkyway",
-        "asset": "photo-milkyway",
-        "photoId": "6adJJmewoUg",
-        "imageId": "photo-1594565295818-2e042ddaf6e5",
-        "photographer": "Md Mahdi",
-        "url": "https://unsplash.com/photos/orange-light-on-black-background-6adJJmewoUg",
+        "key": "interiorDark",
+        "asset": "photo-interiorDark",
+        "photoId": "rDMacl1FDjw",
+        "imageId": "photo-1618123069754-cd64c230a169",
+        "photographer": "Klim Musalimov",
+        "url": "https://unsplash.com/photos/black-fabric-with-wrinkled-texture-rDMacl1FDjw",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      },
+      {
+        "key": "trails",
+        "asset": "photo-trails",
+        "photoId": "dqQMZ6Vozvk",
+        "imageId": "photo-1641766378723-9392957449b6",
+        "photographer": "Mariola Grobelska",
+        "url": "https://unsplash.com/photos/a-group-of-orange-streaks-of-light-on-a-black-background-dqQMZ6Vozvk",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      },
+      {
+        "key": "sea",
+        "asset": "photo-sea",
+        "photoId": "APJtnTolIMs",
+        "imageId": "photo-1709377058964-929af7f2d02f",
+        "photographer": "Pawel Czerwinski",
+        "url": "https://unsplash.com/photos/a-black-and-white-photo-of-wavy-lines-APJtnTolIMs",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      },
+      {
+        "key": "magnolia",
+        "asset": "photo-magnolia",
+        "photoId": "_BTOMrRpyRA",
+        "imageId": "photo-1700469880511-3ef0cee47985",
+        "photographer": "Trophim Laptev",
+        "url": "https://unsplash.com/photos/a-glass-object-with-a-black-background-_BTOMrRpyRA",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      },
+      {
+        "key": "roses",
+        "asset": "photo-roses",
+        "photoId": "DQ2lqx_6RD0",
+        "imageId": "photo-1708457753320-02e52a276a80",
+        "photographer": "Pawel Czerwinski",
+        "url": "https://unsplash.com/photos/a-black-and-red-background-with-a-curved-design-DQ2lqx_6RD0",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      },
+      {
+        "key": "fluidBlue",
+        "asset": "photo-fluidBlue",
+        "photoId": "CL3orMYdm-I",
+        "imageId": "photo-1610312217105-4760d7407a0d",
+        "photographer": "Pawel Czerwinski",
+        "url": "https://unsplash.com/photos/black-and-white-abstract-painting-CL3orMYdm-I",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      },
+      {
+        "key": "cityNight",
+        "asset": "photo-cityNight",
+        "photoId": "tvFeF_k_9NQ",
+        "imageId": "photo-1770069978071-7b0094a44bb7",
+        "photographer": "Liana S",
+        "url": "https://unsplash.com/photos/abstract-streaks-of-orange-light-on-dark-background-tvFeF_k_9NQ",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
@@ -36124,15 +36147,17 @@
       }
     ],
     "fullAssetRefs": {
-      "photo-cityTeal": "assets/images/cityTeal.webp",
-      "photo-dusk": "assets/images/dusk.webp",
-      "photo-silk": "assets/images/silk.webp",
-      "photo-aurora": "assets/images/aurora.webp",
-      "photo-ocean": "assets/images/ocean.webp",
-      "photo-embers": "assets/images/embers.webp",
-      "photo-forestBlue": "assets/images/forestBlue.webp",
-      "photo-chrome": "assets/images/chrome.webp",
-      "photo-milkyway": "assets/images/milkyway.webp",
+      "photo-archGrid": "assets/images/archGrid.webp",
+      "photo-fire": "assets/images/fire.webp",
+      "photo-smoke": "assets/images/smoke.webp",
+      "photo-rain": "assets/images/rain.webp",
+      "photo-interiorDark": "assets/images/interiorDark.webp",
+      "photo-trails": "assets/images/trails.webp",
+      "photo-sea": "assets/images/sea.webp",
+      "photo-magnolia": "assets/images/magnolia.webp",
+      "photo-roses": "assets/images/roses.webp",
+      "photo-fluidBlue": "assets/images/fluidBlue.webp",
+      "photo-cityNight": "assets/images/cityNight.webp",
       "photo-forestDark": "assets/images/forestDark.webp"
     }
   },

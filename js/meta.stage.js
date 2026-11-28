@@ -9677,8 +9677,8 @@ INTRX.meta({
   },
   "radial-menu": {
     "designSize": [
-      200,
-      160
+      680,
+      440
     ],
     "stage": {
       "theme": "dark",
@@ -9702,12 +9702,16 @@ INTRX.meta({
     },
     "useCases": [
       "radial menu",
-      "hold",
-      "polar selection"
+      "pie menu",
+      "design tool"
     ],
     "tier": "free",
     "thumb": "hero",
-    "addedAt": "2026-11"
+    "addedAt": "2026-11",
+    "thumbDesignSize": [
+      324,
+      168
+    ]
   },
   "elastic-tabs": {
     "designSize": [
@@ -12420,8 +12424,8 @@ INTRX.meta({
   },
   "page-transition": {
     "designSize": [
-      240,
-      212
+      372,
+      448
     ],
     "stage": {
       "theme": "dark",
@@ -12444,15 +12448,16 @@ INTRX.meta({
       "aria": "region"
     },
     "useCases": [
-      "columns",
+      "page transition",
+      "shared element",
       "navigation"
     ],
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      220,
-      156
+      324,
+      168
     ]
   },
   "logo-marquee": {
@@ -15245,8 +15250,8 @@ INTRX.meta({
   },
   "micro-star-rating": {
     "designSize": [
-      400,
-      400
+      480,
+      316
     ],
     "thumbDesignSize": [
       324,
@@ -15265,9 +15270,9 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "useCases": [
-      "Buttons & Micro",
-      "stars",
-      "accessible feedback"
+      "star rating",
+      "review",
+      "half-star slider"
     ],
     "addedAt": "2026-11"
   },
@@ -16168,7 +16173,7 @@ INTRX.meta({
   "micro-stateful-button": {
     "designSize": [
       480,
-      320
+      300
     ],
     "thumbDesignSize": [
       324,
@@ -16192,9 +16197,9 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "useCases": [
-      "Buttons & Micro",
-      "stateful",
-      "accessible"
+      "upload button",
+      "async progress",
+      "error and retry"
     ],
     "addedAt": "2026-11"
   },
@@ -16954,8 +16959,8 @@ INTRX.meta({
   },
   "ui-bloom-menu": {
     "designSize": [
-      640,
-      520
+      520,
+      440
     ],
     "stage": {
       "theme": "dark",
@@ -16976,9 +16981,9 @@ INTRX.meta({
     "origin": "extension",
     "isNew": true,
     "useCases": [
-      "Layout & UI",
-      "bloom",
-      "accessible"
+      "bloom menu",
+      "floating action button",
+      "create menu"
     ],
     "addedAt": "2026-11"
   },
@@ -17199,8 +17204,8 @@ INTRX.meta({
   },
   "ui-feedback-widget": {
     "designSize": [
-      640,
-      520
+      660,
+      456
     ],
     "stage": {
       "theme": "dark",
@@ -17221,9 +17226,9 @@ INTRX.meta({
     "origin": "extension",
     "isNew": true,
     "useCases": [
-      "Layout & UI",
-      "feedback",
-      "accessible"
+      "feedback widget",
+      "rating",
+      "screenshot"
     ],
     "addedAt": "2026-11"
   },
@@ -17719,8 +17724,8 @@ INTRX.meta({
   },
   "text-squiggle-wave": {
     "designSize": [
-      640,
-      520
+      600,
+      360
     ],
     "stage": {
       "theme": "dark",
@@ -17746,9 +17751,9 @@ INTRX.meta({
     "origin": "extension",
     "isNew": true,
     "useCases": [
-      "Text & Type",
-      "wave",
-      "accessible"
+      "link underline",
+      "editorial",
+      "hover state"
     ],
     "addedAt": "2026-11"
   },
@@ -18423,8 +18428,8 @@ INTRX.meta({
   },
   "scroll-parallax-columns": {
     "designSize": [
-      640,
-      520
+      760,
+      440
     ],
     "stage": {
       "theme": "dark",
@@ -18444,15 +18449,15 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "thumbDesignSize": [
-      372,
-      160
+      324,
+      168
     ],
     "origin": "extension",
     "isNew": true,
     "useCases": [
-      "Scroll",
-      "columns",
-      "accessible"
+      "parallax gallery",
+      "exhibition",
+      "masonry scroll"
     ],
     "addedAt": "2026-11"
   },

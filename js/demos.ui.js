@@ -505,19 +505,253 @@ INTRX.register({
  title:"Page Transition",
  cat:"Layout & UI",
  rootClass:"d-curtain",
- tags:["page slide","curtain","navigation"],
+ tags:["page transition","shared element","navigation","inbox","FLIP"],
  libs:[],
- desc:"A four-page local navigator uses mirrored 350ms page slides and a narrow curtain. Rapid navigation retargets from the displayed screen while the persistent frame stays in place.",
- seen:"Pattern family: directional route transitions",
- hint:"Press · A curtain wipes from one route to the next",
- html:`<div class="d-curtain"><div class="d-curtain-card"><div class="d-curtain-screen"><h3 class="d-curtain-title">HOME</h3><p class="d-curtain-copy">A place to begin.</p><ul class="d-curtain-content"><li><b>Latest project</b><span>Northwind</span></li><li><b>Journal</b><span>12 posts</span></li><li><b>Open roles</b><span>2</span></li></ul></div><div class="d-curtain-wipe" aria-hidden="true"><i></i><span class="d-curtain-peek"><b>WORK</b><em>Selected projects and ideas.</em></span></div><nav class="d-curtain-nav" aria-label="Demo pages"><button class="d-curtain-back" type="button">Back</button><button class="d-curtain-next" type="button">Next: Work</button></nav></div><span class="d-curtain-status" role="status"></span></div>`,
- css:`.d-curtain{position:relative;top:4px;font-family:Geist,system-ui,sans-serif;color:#f1f1f1}.d-curtain-card{position:absolute;left:10px;top:0;width:220px;height:198px;overflow:clip;border:1px solid #ffffff0f;border-radius:14px;background:#1c1c1c;box-shadow:0 1px 2px #0000001f,0 8px 20px -8px #0000002e}.d-curtain-screen{position:absolute;inset:0;pointer-events:none}.d-curtain-title{position:absolute;left:15px;top:17px;margin:0;font:600 15px/20px Geist,system-ui,sans-serif}.d-curtain-copy{position:absolute;left:15px;top:45px;margin:0;color:#9c9c9c;font:400 12px/18px Geist,system-ui,sans-serif}.d-curtain-content{position:absolute;left:15px;top:73px;width:188px;margin:0;padding:0;list-style:none}.d-curtain-content li{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:8px;height:22px;border-top:1px solid #ffffff0f;color:#f1f1f1;font:400 12px/1 Geist,system-ui,sans-serif;white-space:nowrap}.d-curtain-content b{font-weight:400}.d-curtain-content span{color:#9c9c9c}.d-curtain-nav{position:absolute;left:14px;right:14px;bottom:14px;display:flex;justify-content:space-between;gap:10px;z-index:3}.d-curtain-nav button{height:26px;padding:0 10px;border:1px solid #ffffff0f;border-radius:8px;background:#272727;color:#f1f1f1;font:500 11.5px Geist,system-ui,sans-serif;cursor:pointer}.d-curtain-nav button:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}.d-curtain-wipe{position:absolute;left:110px;top:-1px;width:88px;height:100%;background:linear-gradient(90deg,#282828,#252525);transform:translateX(120px);pointer-events:none;z-index:2}.d-curtain-wipe i{position:absolute;left:-2px;top:0;width:2px;height:100%;background:#ffffff59}.d-curtain-peek{display:none}.d-curtain[data-mode="thumb"] .d-curtain-card{width:200px;height:150px}.d-curtain[data-mode="thumb"] .d-curtain-nav{display:none}.d-curtain[data-mode="thumb"] .d-curtain-title{left:14px;top:15px;font-size:13px;line-height:18px}.d-curtain[data-mode="thumb"] .d-curtain-copy{left:14px;top:36px;font-size:11px;line-height:16px}.d-curtain[data-mode="thumb"] .d-curtain-content{left:14px;top:62px;width:172px}.d-curtain[data-mode="thumb"] .d-curtain-content li{height:20px;font-size:11px}.d-curtain[data-mode="thumb"] .d-curtain-peek{display:block;position:absolute;left:12px;right:8px;top:16px}.d-curtain-peek b{display:block;color:#f1f1f1;font:600 13px/18px Geist,system-ui,sans-serif}.d-curtain-peek em{display:block;margin-top:3px;color:#9c9c9c;font:400 11px/16px Geist,system-ui,sans-serif}.d-curtain[data-mode="thumb"][data-used="false"] .d-curtain-wipe{transform:none}.d-curtain-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);font-size:13px}@media(prefers-reduced-motion:reduce){.d-curtain-screen{transform:none!important;filter:none!important}.d-curtain-wipe{will-change:auto}}`,
- js:`const pages=['HOME','WORK','ABOUT','CONTACT'],descriptions=['A place to begin.','Selected projects and ideas.','A little about the studio.','Start a conversation.'],rows=[[['Latest project','Northwind'],['Journal','12 posts'],['Open roles','2']],[['Northwind rebrand','2026'],['Atlas maps','2025'],['Harbor typeface','2024']],[['Founded','2019, Lisbon'],['Team','8 people'],['Focus','Interface motion']],[['New projects','From March'],['Reply time','Within 2 days'],['Studio','Lisbon']]],peek=root.querySelector('.d-curtain-peek'),card=root.querySelector('.d-curtain-card'),screen=root.querySelector('.d-curtain-screen'),title=root.querySelector('h3'),copy=root.querySelector('p'),next=root.querySelector('.d-curtain-next'),back=root.querySelector('.d-curtain-back'),wipe=root.querySelector('.d-curtain-wipe'),status=root.querySelector('[role="status"]');let index=0,animations=[],ghost=null,token=0;
-root.dataset.mode=ctx.mode;root.dataset.used='false';root.dataset.phase='idle';root.dataset.page=pages[0];function clear(){animations.forEach(a=>a.cancel());animations=[];if(ghost)ghost.remove();ghost=null;}
-function go(direction){const visual=getComputedStyle(screen),from={transform:visual.transform,opacity:visual.opacity,filter:visual.filter},wipeVisual=getComputedStyle(wipe).transform,moving=root.dataset.phase==='moving',first=root.dataset.used==='false',own=++token;clear();ghost=screen.cloneNode(true);ghost.className='d-curtain-screen d-curtain-ghost';ghost.setAttribute('aria-hidden','true');ghost.inert=true;card.insertBefore(ghost,screen);index=(index+direction+4)%4;title.textContent=pages[index];copy.textContent=descriptions[index];screen.querySelectorAll('li').forEach((row,i)=>{row.firstChild.textContent=rows[index][i][0];row.lastChild.textContent=rows[index][i][1];});peek.firstChild.textContent=pages[index];peek.lastChild.textContent=descriptions[index];next.textContent='Next: '+pages[(index+1)%4].toLowerCase().replace(/^./,c=>c.toUpperCase());root.dataset.used='true';root.dataset.page=pages[index];root.dataset.direction=direction>0?'forward':'back';root.dataset.phase='moving';status.textContent=pages[index]+' page';const ease='cubic-bezier(.22,1,.36,1)',duration=ctx.reducedMotion?150:350;
-animations.push(ghost.animate([ctx.reducedMotion?{opacity:from.opacity}:from,ctx.reducedMotion?{opacity:0}:{transform:'translateX('+(-direction*30)+'px)',opacity:0,filter:'blur(2px)'}],{duration,easing:ease}));const incoming=screen.animate([ctx.reducedMotion?{opacity:0}:{transform:'translateX('+(direction*30)+'px)',opacity:0,filter:'blur(2px)'},{transform:'none',opacity:1,filter:'none'}],{duration,easing:ease});animations.push(incoming);if(!ctx.reducedMotion){const end=direction>0?-210:120;animations.push(wipe.animate([{transform:moving||first?wipeVisual:'translateX('+(direction>0?120:-210)+'px)'},{transform:'translateX('+end+'px)'}],{duration:350,easing:ease}));}incoming.finished.then(()=>{if(own!==token)return;clear();root.dataset.phase='idle';}).catch(()=>{});ctx.emit('navigate',{page:pages[index],direction});}
-next.addEventListener('click',()=>go(1));back.addEventListener('click',()=>go(-1));root.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();e.stopPropagation();go(e.key==='ArrowRight'?1:-1);}});ctx.onAction('next',()=>go(1));ctx.onAction('back',()=>go(-1));return()=>{token++;clear();};`,
- prompt:`Build original v4 Page Transition184:1829. Hero220x156 places a200x150 radius14 card10,0 showing the live page screen at thumbnail size: 13px title at14,15, 11px description at14,36 and the page's three 11px label/value rows (20px, hairline dividers, 172px wide) from14,62; hold the88px curtain at111,-1 and its2px leading edge109,-1, carrying the incoming page's 13px title and 11px description (WORK / Selected projects and ideas.) at12,16 inside it. Full240x212 keeps a220x198 frame and readable HOME/WORK/ABOUT/CONTACT screens, each with three 12px label/value rows in place of a grey block (HOME: Latest project Northwind, Journal 12 posts, Open roles 2; WORK: Northwind rebrand 2026, Atlas maps 2025, Harbor typeface 2024; ABOUT: Founded 2019, Lisbon, Team 8 people, Focus Interface motion; CONTACT: New projects From March, Reply time Within 2 days, Studio Lisbon), real Back/Next navigation and page status. Native forward/back and shared dock navigate the four pages cyclically without changing browser routes. Apply Page slide350ms ease-out: outgoing -30px/opacity0/blur2, incoming +30px to rest; mirror on Back. Keep persistent frame/nav shared, sweep one88px curtain through the frame. Rapid navigation reads the displayed screen before cancelling old WAAPI, retains at most one inert aria-hidden outgoing clone, guards stale finishes, and releases animations on disposal. No busy lock or timer race. Reduced motion uses150ms opacity only; thumbnail retains the exact initial curtain pose. All classes stay prefixed d-curtain, no owned reset or toolbar.`
+ desc:"A mail app moves from its inbox to a message and back. The sender’s avatar, name and subject travel from the row into the message header as shared elements while the list recedes and the message body arrives in a short stagger. Up and down step between messages with a lateral slide, and opening a message marks it read.",
+ seen:"Pattern family: list-to-detail shared element transitions in iOS Mail, Superhuman and Material container transforms",
+ hint:"Press · open a message; its avatar, name and subject morph into the header. Esc or ← goes back",
+ html:`<div class="d-curtain" data-view="inbox" data-phase="idle">
+ <div class="d-curtain-app">
+  <section class="d-curtain-page d-curtain-inbox" aria-label="Inbox">
+   <header class="d-curtain-bar">
+    <div class="d-curtain-heading"><h3 class="d-curtain-h">Inbox</h3><span class="d-curtain-count" aria-live="off">3 unread</span></div>
+    <div class="d-curtain-tools">
+     <button type="button" class="d-curtain-icon" aria-label="Search mail"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4L14 14"/></svg></button>
+     <button type="button" class="d-curtain-icon" aria-label="Compose"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.6 2.8l2.6 2.6-7.4 7.4-3.3.7.7-3.3z"/><path d="M9.2 4.2l2.6 2.6"/></svg></button>
+    </div>
+   </header>
+   <div class="d-curtain-tabs" aria-hidden="true"><span class="d-curtain-tab d-curtain-tab--on">Primary</span><span class="d-curtain-tab">Updates <b>12</b></span><span class="d-curtain-tab">Later</span></div>
+   <ul class="d-curtain-list" aria-label="Messages"></ul>
+  </section>
+  <section class="d-curtain-page d-curtain-detail" aria-label="Message">
+   <div class="d-curtain-detail-bg" aria-hidden="true"></div>
+   <header class="d-curtain-bar d-curtain-dbar">
+    <button type="button" class="d-curtain-back"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5L5.5 8l4.5 4.5"/></svg>Inbox</button>
+    <div class="d-curtain-pager"><span class="d-curtain-pos">1 of 5</span><button type="button" class="d-curtain-icon d-curtain-prev" aria-label="Previous message"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 10l4-4 4 4"/></svg></button><button type="button" class="d-curtain-icon d-curtain-next" aria-label="Next message"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></button></div>
+   </header>
+   <article class="d-curtain-msg">
+    <h2 class="d-curtain-subject"></h2>
+    <div class="d-curtain-tags"></div>
+    <div class="d-curtain-from"><span class="d-curtain-av d-curtain-av--lg"></span><span class="d-curtain-who"><b class="d-curtain-name"></b><span class="d-curtain-meta"></span></span></div>
+    <div class="d-curtain-body"></div>
+    <div class="d-curtain-file"><span class="d-curtain-fileicon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 1.8h5l3 3v9.4H4z"/><path d="M9 1.8v3h3"/><path d="M6 9h4M6 11.4h4"/></svg></span><span class="d-curtain-filetext"><b class="d-curtain-filename"></b><span class="d-curtain-filesize"></span></span></div>
+   </article>
+   <div class="d-curtain-reply" aria-hidden="true"><span class="d-curtain-replytext"></span><svg viewBox="0 0 16 16"><path d="M2.5 8h9M8 3.5L12.5 8 8 12.5"/></svg></div>
+  </section>
+ </div>
+ <span class="d-curtain-status" role="status"></span>
+</div>`,
+ css:`.d-curtain{--fs:var(--fit-scale,1);--ink:#f2f2f2;--ink-2:#b4b4b4;--ink-3:#8c8c8c;--edge:rgba(255,255,255,.09);--fill:rgba(255,255,255,.05);--fill-2:rgba(255,255,255,.08);--surface:#191919;--accent:#fa7319;position:relative;width:100%;height:100%;color:var(--ink);font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.d-curtain *{box-sizing:border-box}
+.d-curtain :where(h2,h3,p,ul){margin:0;padding:0}
+.d-curtain :where(button){font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.d-curtain :where(svg){display:block;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.d-curtain-app{position:absolute;inset:0;overflow:hidden;border-radius:18px;background:linear-gradient(#1b1b1b,#171717);box-shadow:inset 0 0 0 1px var(--edge),inset 0 1px 0 rgba(255,255,255,.05),0 1px 2px rgba(0,0,0,.45),0 28px 56px -28px rgba(0,0,0,.75)}
+.d-curtain-page{position:absolute;inset:0}
+.d-curtain[data-view="inbox"][data-phase="idle"] .d-curtain-detail,.d-curtain[data-view="detail"][data-phase="idle"] .d-curtain-inbox{visibility:hidden}
+.d-curtain-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px;padding:0 12px 0 18px}
+.d-curtain-heading{display:flex;align-items:baseline;gap:8px;min-width:0}
+.d-curtain-h{font-size:20px;line-height:24px;font-weight:600;letter-spacing:-.02em}
+.d-curtain-count{display:inline-block;font-size:12px;line-height:16px;color:var(--ink-3)}
+.d-curtain-tools,.d-curtain-pager{display:flex;align-items:center;gap:2px}
+.d-curtain-icon{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;color:var(--ink-2);transition:background-color var(--dur-quick,150ms) var(--ease-out,cubic-bezier(.22,1,.36,1)),color var(--dur-quick,150ms) var(--ease-out,cubic-bezier(.22,1,.36,1))}
+.d-curtain-icon svg{width:16px;height:16px}
+@media (hover:hover){.d-curtain-icon:hover{background:var(--fill-2);color:var(--ink)}}
+.d-curtain-tabs{display:flex;gap:4px;padding:0 14px 6px}
+.d-curtain-tab{display:flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:12px;line-height:16px;font-weight:500;color:var(--ink-3)}
+.d-curtain-tab b{font-weight:500;font-size:11px;line-height:16px;padding:0 6px;border-radius:999px;background:var(--fill-2);color:var(--ink-2)}
+.d-curtain-tab--on{color:var(--ink);background:var(--fill);box-shadow:inset 0 0 0 1px var(--edge)}
+.d-curtain-list{list-style:none;padding:0 8px}
+.d-curtain-list li{position:relative}
+.d-curtain-list li+li::before{content:'';position:absolute;left:64px;right:10px;top:0;height:1px;background:rgba(255,255,255,.05)}
+.d-curtain-row{position:relative;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;width:100%;padding:8px 10px 8px 16px;border-radius:12px;text-align:left;transition:background-color var(--dur-quick,150ms) var(--ease-out,cubic-bezier(.22,1,.36,1)),transform var(--dur-fast,250ms) var(--ease-pop,cubic-bezier(.34,1.36,.64,1))}
+@media (hover:hover){.d-curtain-row:hover{background:rgba(255,255,255,.04)}}
+.d-curtain-row:active{transform:scale(.99);transition-duration:var(--dur-micro,80ms)}
+.d-curtain-row[data-pressed="true"]{background:rgba(255,255,255,.06)}
+.d-curtain-av{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--av,#333);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1),inset 0 1px 0 rgba(255,255,255,.08);font-size:12px;line-height:1;font-weight:600;letter-spacing:.02em;color:#e6e6e6;transform-origin:0 0}
+.d-curtain-main{display:flex;flex-direction:column;gap:2px;min-width:0}
+.d-curtain-line{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.d-curtain-row .d-curtain-name{font-size:13.5px;line-height:17px;font-weight:500;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.d-curtain-time{flex:none;font-size:11.5px;line-height:16px;color:var(--ink-3)}
+.d-curtain-subj{display:block;font-size:13px;line-height:17px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transform-origin:0 0}
+.d-curtain-prev{display:block;font-size:12.5px;line-height:16px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.d-curtain-row[data-unread="true"] .d-curtain-name,.d-curtain-row[data-unread="true"] .d-curtain-subj{color:var(--ink);font-weight:600}
+.d-curtain-row[data-unread="true"] .d-curtain-time{color:var(--ink-2)}
+.d-curtain-dot{position:absolute;left:5px;top:14px;width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(250,115,25,.14);opacity:0;transform:scale(.5);transition:opacity var(--dur-quick,150ms) var(--ease-out,cubic-bezier(.22,1,.36,1)),transform var(--dur-quick,150ms) var(--ease-out,cubic-bezier(.22,1,.36,1))}
+.d-curtain-row[data-unread="true"] .d-curtain-dot{opacity:1;transform:none}
+.d-curtain-clip{display:inline-block;width:12px;height:12px;margin-right:4px;vertical-align:-1px;color:var(--ink-3)}
+.d-curtain-clip svg{width:12px;height:12px}
+.d-curtain-row[data-flying="true"] :is(.d-curtain-av,.d-curtain-name,.d-curtain-subj){opacity:0}
+.d-curtain-row:focus-visible,.d-curtain-back:focus-visible,.d-curtain-icon:focus-visible{outline:2px solid var(--focus-ring,#ff8a3d);outline-offset:-2px}
+.d-curtain-detail-bg{position:absolute;inset:0;background:linear-gradient(#1b1b1b,#171717)}
+.d-curtain-dbar{position:relative;padding-left:8px}
+.d-curtain-back{display:flex;align-items:center;gap:2px;height:32px;padding:0 10px 0 4px;border-radius:10px;font-size:14px;line-height:18px;font-weight:500;color:var(--ink-2);transition:background-color var(--dur-quick,150ms) var(--ease-out,cubic-bezier(.22,1,.36,1)),color var(--dur-quick,150ms) var(--ease-out,cubic-bezier(.22,1,.36,1))}
+.d-curtain-back svg{width:18px;height:18px}
+@media (hover:hover){.d-curtain-back:hover{background:var(--fill-2);color:var(--ink)}}
+.d-curtain-pos{margin-right:6px;font-size:12px;line-height:16px;color:var(--ink-3)}
+.d-curtain-msg{position:relative;padding:0 20px}
+.d-curtain-subject{display:block;font-size:19px;line-height:25px;font-weight:600;letter-spacing:-.015em;color:var(--ink);transform-origin:0 0}
+.d-curtain-tags{display:flex;gap:6px;margin-top:10px}
+.d-curtain-tag{display:flex;align-items:center;height:22px;padding:0 9px;border-radius:999px;font-size:11px;line-height:16px;font-weight:500;color:var(--ink-2);background:var(--fill);box-shadow:inset 0 0 0 1px var(--edge)}
+.d-curtain-tag--accent{color:#ffa466;background:rgba(250,115,25,.12);box-shadow:inset 0 0 0 1px rgba(250,115,25,.28)}
+.d-curtain-from{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:11px;margin-top:14px}
+.d-curtain-av--lg{width:40px;height:40px;font-size:13px}
+.d-curtain-who{display:flex;flex-direction:column;min-width:0}
+.d-curtain-from .d-curtain-name{align-self:flex-start;font-size:14px;line-height:19px;font-weight:600;transform-origin:0 0;white-space:nowrap}
+.d-curtain-meta{font-size:12px;line-height:17px;color:var(--ink-3)}
+.d-curtain-body{display:flex;flex-direction:column;gap:8px;margin-top:14px;font-size:13px;line-height:20px;color:var(--ink-2)}
+.d-curtain-body p:first-child,.d-curtain-body p:last-child{color:var(--ink)}
+.d-curtain-file{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:center;gap:10px;margin-top:14px;padding:8px 12px 8px 8px;border-radius:12px;background:var(--fill);box-shadow:inset 0 0 0 1px var(--edge),inset 0 1px 0 rgba(255,255,255,.04)}
+.d-curtain-file[hidden]{display:none}
+.d-curtain-fileicon{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:rgba(250,115,25,.12);color:#ffa466;box-shadow:inset 0 0 0 1px rgba(250,115,25,.24)}
+.d-curtain-fileicon svg{width:16px;height:16px}
+.d-curtain-filetext{display:flex;flex-direction:column;min-width:0}
+.d-curtain-filename{font-size:12.5px;line-height:17px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.d-curtain-filesize{font-size:11.5px;line-height:16px;color:var(--ink-3)}
+.d-curtain-reply{position:absolute;left:12px;right:12px;bottom:12px;display:flex;align-items:center;justify-content:space-between;height:40px;padding:0 8px 0 14px;border-radius:13px;background:var(--fill);box-shadow:inset 0 0 0 1px var(--edge);font-size:13px;color:var(--ink-3)}
+.d-curtain-reply svg{width:28px;height:28px;padding:6px;border-radius:9px;background:var(--accent);color:#1a0d03;stroke-width:1.8}
+.d-curtain-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* Thumbnail: a compact inbox that opens one message and returns. */
+.d-curtain[data-mode="thumb"] .d-curtain-app{border-radius:16px}
+.d-curtain[data-mode="thumb"] .d-curtain-bar{height:46px;padding:0 10px 0 16px}
+.d-curtain[data-mode="thumb"] .d-curtain-h{font-size:17px;line-height:22px}
+.d-curtain[data-mode="thumb"] :is(.d-curtain-tabs,.d-curtain-prev,.d-curtain-tools,.d-curtain-tags,.d-curtain-body,.d-curtain-file,.d-curtain-reply,.d-curtain-pos){display:none}
+.d-curtain[data-mode="thumb"] .d-curtain-list{padding:0 6px}
+.d-curtain[data-mode="thumb"] .d-curtain-list li:nth-child(n+3){display:none}
+.d-curtain[data-mode="thumb"] .d-curtain-row{padding:9px 10px 9px 14px;gap:11px}
+.d-curtain[data-mode="thumb"] .d-curtain-dot{top:16px}
+.d-curtain[data-mode="thumb"] :is(.d-curtain-count,.d-curtain-time,.d-curtain-meta){font-size:max(11px,calc(11px / var(--fs)))}
+.d-curtain[data-mode="thumb"] .d-curtain-subj{font-size:max(12px,calc(11.5px / var(--fs)))}
+.d-curtain[data-mode="thumb"] .d-curtain-dbar{height:42px}
+.d-curtain[data-mode="thumb"] .d-curtain-msg{padding:0 16px}
+.d-curtain[data-mode="thumb"] .d-curtain-subject{font-size:16px;line-height:21px}
+.d-curtain[data-mode="thumb"] .d-curtain-from{margin-top:12px;grid-template-columns:36px minmax(0,1fr);gap:10px}
+.d-curtain[data-mode="thumb"] .d-curtain-av--lg{width:36px;height:36px;font-size:12px}
+.d-curtain[data-mode="thumb"] .d-curtain-from .d-curtain-name{font-size:13.5px;line-height:18px}
+[data-stage-theme="light"] .d-curtain{--ink:#171717;--ink-2:#4a4a4a;--ink-3:#6b6b6b;--edge:rgba(0,0,0,.09);--fill:rgba(0,0,0,.035);--fill-2:rgba(0,0,0,.06)}
+[data-stage-theme="light"] .d-curtain-app,[data-stage-theme="light"] .d-curtain-detail-bg{background:linear-gradient(#fff,#fbfbfb)}
+[data-stage-theme="light"] .d-curtain-app{box-shadow:inset 0 0 0 1px var(--edge),0 1px 2px rgba(0,0,0,.08),0 24px 48px -28px rgba(0,0,0,.25)}
+[data-stage-theme="light"] .d-curtain-av{background:var(--avl,#e5e5e5);color:#333;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+[data-stage-theme="light"] .d-curtain-list li+li::before{background:rgba(0,0,0,.06)}
+[data-stage-theme="light"] .d-curtain-row[data-pressed="true"]{background:rgba(0,0,0,.05)}
+@media (hover:hover){[data-stage-theme="light"] .d-curtain-row:hover{background:rgba(0,0,0,.03)}}
+[data-stage-theme="light"] :is(.d-curtain-tag--accent,.d-curtain-fileicon){color:#b04a0b}
+@media (prefers-reduced-motion:reduce){.d-curtain *{transition-duration:var(--dur-quick,150ms)!important;transition-property:opacity,color,background-color!important}.d-curtain-row:active{transform:none}}`,
+ js:`const C='d-curtain',q=s=>root.querySelector('.'+C+'-'+s);
+const thumb=ctx.mode==='thumb',reduced=ctx.reducedMotion||matchMedia('(prefers-reduced-motion: reduce)').matches;
+root.dataset.mode=ctx.mode;
+const EASE='cubic-bezier(.22,1,.36,1)',CLOSE='cubic-bezier(.4,0,.2,1)';
+const M=[
+ {name:'Maya Okafor',ini:'MO',av:'#3b3631',avl:'#eee6dd',time:'9:41',unread:true,subject:'Atlas launch: final copy review',preview:'I left three comments on the hero and one on pricing. Can you confirm the plan names?',to:'to me, Jonas',when:'Today 9:41',tags:['Work','Atlas'],body:['Hi Jonas,','I left three comments on the hero and one on pricing. Can you confirm the plan names before Thursday?','The Team plan legal note still says 2026.','Thanks, Maya'],file:['atlas-launch-copy-v7.pdf','PDF · 2.4 MB']},
+ {name:'Northwind Billing',ini:'NB',av:'#30363b',avl:'#dfe6ec',time:'8:15',unread:true,subject:'Invoice NW-2291 for November',preview:'Your invoice for $1,284.00 is ready. Payment is due on 12 December.',to:'to billing@halcyon.studio',when:'Today 8:15',tags:['Finance'],body:['Hello Halcyon Studio,','Your invoice for $1,284.00 covering 1 to 30 November is ready. Payment is due on 12 December.','Team plan, 12 seats, plus 1.8 TB of transfer.','Northwind Billing'],file:['NW-2291.pdf','PDF · 186 KB']},
+ {name:'Theo Lindqvist',ini:'TL',av:'#333a36',avl:'#dfe9e2',time:'Yesterday',unread:false,subject:'Offsite in Lisbon: flights booked',preview:'Booked TAP 1357 on the 14th, landing at 11:05. The hotel is two streets from the river.',to:'to the studio',when:'Yesterday 18:20',tags:['Travel'],body:['Hi all,','Flights are booked: TAP 1357 on 14 March, landing at 11:05. The hotel is in Cais do Sodré.','Bring a jacket for the evening walk.','Theo'],file:['lisbon-itinerary.pdf','PDF · 412 KB']},
+ {name:'Priya Raman',ini:'PR',av:'#36333b',avl:'#e7e2ee',time:'Yesterday',unread:true,subject:'Re: Design review notes',preview:'Agreed on the spacing scale. Let’s keep 4px as the base and drop the 6px step.',to:'to me',when:'Yesterday 14:02',tags:['Design'],body:['Jonas,','Agreed on the spacing scale. Let’s keep 4px as the base and drop the 6px step except in chips.','I’ll update the tokens file tonight.','Priya'],file:null},
+ {name:'Halden Type',ini:'HT',av:'#393939',avl:'#e8e8e8',time:'Mon',unread:false,subject:'Your font licence is ready',preview:'Halden Grotesk Desktop, 5 seats, is attached with your receipt.',to:'to me',when:'Monday 10:12',tags:['Receipts'],body:['Thank you for your order.','Halden Grotesk Desktop for 5 seats is attached, with receipt HT-40817.','It covers print, apps and the web.','Halden Type'],file:['halden-grotesk-desktop.zip','ZIP · 3.1 MB']}
+];
+const inbox=q('inbox'),detail=q('detail'),list=q('list'),count=q('count'),status=q('status'),bg=q('detail-bg'),bar=q('dbar'),msg=q('msg'),reply=q('reply');
+const dSubject=q('subject'),dAv=detail.querySelector('.'+C+'-av'),dName=detail.querySelector('.'+C+'-name'),dMeta=q('meta'),dTags=q('tags'),dBody=q('body'),dFile=q('file'),pos=q('pos'),back=q('back'),prevB=q('prev'),nextB=q('next'),replyText=q('replytext');
+let view='inbox',current=-1,anims=[],token=0,dead=false,timers=[];
+const abort=new AbortController(),on=(n,e,f)=>n.addEventListener(e,f,{signal:abort.signal});
+const later=(f,ms)=>{const t=setTimeout(()=>{if(!dead)f();},ms);timers.push(t);return t;};
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls.split(' ').map(c=>C+'-'+c).join(' ');if(text!=null)n.textContent=text;return n;};
+const CLIP='<svg viewBox="0 0 16 16"><path d="M10.4 5.6l-4.6 4.6a1.4 1.4 0 0 0 2 2l5-5a2.8 2.8 0 0 0-4-4L3.9 8.1a4.2 4.2 0 0 0 6 6l3.4-3.4"/></svg>';
+const rows=M.map((m,i)=>{
+ const li=el('li'),b=el('button','row');b.type='button';
+ const av=el('span','av',m.ini);av.style.setProperty('--av',m.av);av.style.setProperty('--avl',m.avl);av.setAttribute('aria-hidden','true');
+ const main=el('span','main'),line=el('span','line');line.append(el('b','name',m.name),el('span','time',m.time));
+ const prev=el('span','prev');
+ if(m.file){const c=el('span','clip');c.innerHTML=CLIP;prev.append(c);}
+ prev.append(m.preview);
+ main.append(line,el('span','subj',m.subject),prev);
+ const dot=el('i','dot');dot.setAttribute('aria-hidden','true');
+ b.append(av,main,dot);li.append(b);list.append(li);
+ on(b,'click',()=>open(i,'ui'));
+ return b;
+});
+function label(i){const m=M[i];rows[i].dataset.unread=String(m.unread);rows[i].setAttribute('aria-label',m.name+', '+m.subject+', '+m.time+(m.unread?', unread':''));}
+M.forEach((m,i)=>label(i));
+const unreadText=()=>{const n=M.filter(m=>m.unread).length;return n?n+' unread':'All read';};
+count.textContent=unreadText();
+function swapCount(){
+ const t=unreadText();if(count.textContent===t)return;
+ if(reduced){count.textContent=t;return;}
+ const out=count.animate([{opacity:1,transform:'none',filter:'blur(0)'},{opacity:0,transform:'translateY(-4px)',filter:'blur(2px)'}],{duration:150,easing:CLOSE,fill:'forwards'});
+ out.finished.then(()=>{if(dead)return;count.textContent=t;count.animate([{opacity:0,transform:'translateY(4px)',filter:'blur(2px)'},{opacity:1,transform:'none',filter:'blur(0)'}],{duration:250,easing:EASE});out.cancel();}).catch(()=>{});
+}
+function fill(i){
+ const m=M[i];current=i;
+ dSubject.textContent=m.subject;dAv.textContent=m.ini;dAv.style.setProperty('--av',m.av);dAv.style.setProperty('--avl',m.avl);dName.textContent=m.name;dMeta.textContent=m.to+' · '+m.when;
+ dTags.replaceChildren(...m.tags.map((t,k)=>el('span',k===1?'tag tag--accent':'tag',t)));
+ dBody.replaceChildren(...m.body.map(p=>el('p',null,p)));
+ dFile.hidden=!m.file;if(m.file){q('filename').textContent=m.file[0];q('filesize').textContent=m.file[1];}
+ pos.textContent=(i+1)+' of '+M.length;replyText.textContent='Reply to '+m.name.split(' ')[0];
+}
+function read(i,src){if(src==='loop'||!M[i].unread)return;M[i].unread=false;label(i);swapCount();}
+function setView(v,phase){view=v;root.dataset.view=v;root.dataset.phase=phase;inbox.inert=v!=='inbox';detail.inert=v!=='detail';inbox.setAttribute('aria-hidden',String(v!=='inbox'));detail.setAttribute('aria-hidden',String(v!=='detail'));}
+function stop(){anims.forEach(a=>a.cancel());anims=[];rows.forEach(r=>{delete r.dataset.flying;delete r.dataset.pressed;});}
+// Shared-element geometry in the demo's own units, whatever the Stage zoom.
+function frame(){const r=root.getBoundingClientRect(),w=parseFloat(root.style.width)||root.offsetWidth;return{x:r.left,y:r.top,k:(r.width/w)||1};}
+function box(n,f){const b=n.getBoundingClientRect();return{x:(b.left-f.x)/f.k,y:(b.top-f.y)/f.k,w:b.width/f.k};}
+function pairs(i){const r=rows[i],f=frame();return[[r.querySelector('.'+C+'-av'),dAv],[r.querySelector('.'+C+'-name'),dName],[r.querySelector('.'+C+'-subj'),dSubject]].map(([a,b])=>{const A=box(a,f),B=box(b,f),s=b===dAv?A.w/B.w:parseFloat(getComputedStyle(a).fontSize)/parseFloat(getComputedStyle(b).fontSize);return{node:b,t:'translate('+(A.x-B.x).toFixed(2)+'px,'+(A.y-B.y).toFixed(2)+'px) scale('+s.toFixed(4)+')'};});}
+const parts=()=>[bar,dTags,dMeta,dBody,dFile,reply];
+function settle(own,last,done){last.finished.then(()=>{if(own!==token||dead)return;stop();done();}).catch(()=>{});}
+function open(i,src){
+ if(dead)return;stop();const own=++token;fill(i);read(i,src);setView('detail','moving');
+ status.textContent='Opened '+M[i].subject+', from '+M[i].name;ctx.emit('navigate',{page:'message',index:i});
+ const finish=()=>{setView('detail','idle');if(src==='ui')back.focus({preventScroll:true});};
+ if(reduced){const a=detail.animate([{opacity:0},{opacity:1}],{duration:150,easing:'ease-in-out'});anims.push(a);settle(own,a,finish);return;}
+ const row=rows[i];row.dataset.pressed='true';row.dataset.flying='true';
+ const shared=pairs(i).map(p=>p.node.animate([{transform:p.t},{transform:'none'}],{duration:350,easing:EASE}));
+ anims.push(...shared,bg.animate([{opacity:0},{opacity:1}],{duration:250,easing:EASE}),inbox.animate([{opacity:1,transform:'none',filter:'blur(0)'},{opacity:0,transform:'scale(.98)',filter:'blur(2px)'}],{duration:250,easing:EASE,fill:'forwards'}));
+ parts().forEach((n,k)=>anims.push(n.animate([{opacity:0,transform:'translateY(8px)',filter:'blur(2px)'},{opacity:1,transform:'none',filter:'blur(0)'}],{duration:250,delay:80+k*40,easing:EASE,fill:'backwards'})));
+ settle(own,anims[anims.length-1],finish);
+}
+function close(src){
+ if(dead||view!=='detail')return;stop();const own=++token,i=current;setView('inbox','moving');
+ status.textContent='Inbox, '+unreadText();ctx.emit('navigate',{page:'inbox'});
+ const finish=()=>{setView('inbox','idle');if(src==='ui')rows[i].focus({preventScroll:true});};
+ if(reduced){const a=detail.animate([{opacity:1},{opacity:0}],{duration:150,easing:'ease-in-out',fill:'forwards'});anims.push(a);settle(own,a,finish);return;}
+ const row=rows[i];row.dataset.flying='true';
+ const shared=pairs(i).map(p=>p.node.animate([{transform:'none'},{transform:p.t}],{duration:250,easing:EASE,fill:'forwards'}));
+ parts().forEach(n=>anims.push(n.animate([{opacity:1,transform:'none'},{opacity:0,transform:'translateY(4px)'}],{duration:150,easing:CLOSE,fill:'forwards'})));
+ anims.push(bg.animate([{opacity:1},{opacity:0}],{duration:250,easing:EASE,fill:'forwards'}),inbox.animate([{opacity:0,transform:'scale(.98)',filter:'blur(2px)'},{opacity:1,transform:'none',filter:'blur(0)'}],{duration:250,easing:EASE}),...shared);
+ settle(own,shared[0],finish);
+}
+function step(dir,src){
+ if(dead)return;if(view!=='detail'){open(current<0?0:(current+dir+M.length)%M.length,src);return;}
+ stop();const own=++token,i=(current+dir+M.length)%M.length;setView('detail','idle');
+ status.textContent='Message '+(i+1)+' of '+M.length+': '+M[i].subject;ctx.emit('navigate',{page:'message',index:i});
+ if(reduced){fill(i);read(i,src);anims.push(msg.animate([{opacity:0},{opacity:1}],{duration:150,easing:'ease-in-out'}));return;}
+ const outs=[msg,reply].map(n=>n.animate([{opacity:1,transform:'none',filter:'blur(0)'},{opacity:0,transform:'translateX('+(-dir*24)+'px)',filter:'blur(2px)'}],{duration:150,easing:CLOSE,fill:'forwards'}));
+ anims.push(...outs);
+ outs[0].finished.then(()=>{if(own!==token||dead)return;fill(i);read(i,src);const ins=[msg,reply].map(n=>n.animate([{opacity:0,transform:'translateX('+(dir*24)+'px)',filter:'blur(2px)'},{opacity:1,transform:'none',filter:'blur(0)'}],{duration:250,easing:EASE}));outs.forEach(a=>a.cancel());anims=ins;}).catch(()=>{});
+}
+on(back,'click',()=>close('ui'));on(prevB,'click',()=>step(-1,'ui'));on(nextB,'click',()=>step(1,'ui'));
+on(root,'keydown',e=>{
+ const k=e.key;let handled=true;
+ if(view==='inbox'){
+  const at=rows.indexOf(document.activeElement);
+  if(k==='ArrowDown'||k==='ArrowUp')rows[at<0?0:(at+(k==='ArrowDown'?1:-1)+rows.length)%rows.length].focus({preventScroll:true});
+  else if(k==='Home'||k==='End')rows[k==='Home'?0:rows.length-1].focus({preventScroll:true});
+  else if(k==='ArrowRight'&&at>-1)open(at,'ui');
+  else handled=false;
+ }else{
+  if(k==='Escape'||k==='ArrowLeft'||k==='Backspace')close('ui');
+  else if(k==='ArrowDown'||k==='j')step(1,'ui');
+  else if(k==='ArrowUp'||k==='k')step(-1,'ui');
+  else handled=false;
+ }
+ if(handled){e.preventDefault();e.stopPropagation();}
+});
+ctx.onAction('next',()=>{if(view==='inbox')open(current<0?0:(current+1)%M.length,'dock');else step(1,'dock');});
+ctx.onAction('back',()=>{if(view==='detail')close('dock');else status.textContent='Already in the inbox';});
+const fit=()=>root.style.setProperty('--fit-scale',String(ctx.scale||1));
+const ro=new ResizeObserver(fit);ro.observe(stage);fit();
+fill(0);current=-1;setView('inbox','idle');
+// The tile opens a message, holds, and returns until the detail view takes over.
+if(thumb&&!reduced){let n=0;const cycle=()=>later(()=>{open(n%2,'loop');later(()=>{close('loop');n++;cycle();},2600);},1400);cycle();}
+return()=>{dead=true;token++;timers.forEach(clearTimeout);abort.abort();stop();ro.disconnect();};`,
+ prompt:`Build a two-page mail app transition in plain HTML, CSS and JavaScript with no libraries, on a 372 by 448 app surface with 18px radius, built from an inset 1px rgba(255,255,255,.09) hairline, a top highlight and a two-layer shadow on Geist with tabular figures. Page one is the inbox: a 20px/600 Inbox title with a live "3 unread" count, search and compose icon buttons, a Primary / Updates 12 / Later pill row, and five message rows (36px initial avatars on warm and cool neutral tints, 13.5px sender, 11.5px time, 13px subject, 12.5px one-line preview with a paperclip when there is an attachment, and a 6px #fa7319 unread dot with a soft ring). Use real content: Maya Okafor, Atlas launch: final copy review, 9:41; Northwind Billing, Invoice NW-2291 for November, $1,284.00 due 12 December; Theo Lindqvist, Offsite in Lisbon: flights booked, TAP 1357; Priya Raman, Re: Design review notes, 4px base; Halden Type, Your font licence is ready, receipt HT-40817. Page two is the message: a back button (chevron + Inbox), a "1 of 5" position with previous/next chevrons, a 19px/600 subject, tag chips (the second one tinted orange), a 40px avatar with sender name and "to me · Today 9:41", four body paragraphs, an attachment card with an orange file tile, file name and size, and a reply bar with an orange send tile. Opening a row is a shared element transition: measure the row's avatar, name and subject and the message's counterparts with getBoundingClientRect divided by the Stage zoom, then FLIP the message elements from translate + uniform scale (font-size ratio for text, width ratio for the avatar) to rest over 350ms cubic-bezier(.22,1,.36,1) with transform-origin 0 0. Hide the row's own copies while they fly. The inbox recedes to scale .98, blur 2px and opacity 0 in 250ms while the message background fades in; the bar, tags, meta, body, attachment and reply arrive from translateY(8px) and blur 2px with an 80ms delay and a 40ms stagger. Back reverses it in 250ms: shared elements fly home, the rest leaves in 150ms with cubic-bezier(.4,0,.2,1), the inbox resolves from scale .98. Up and down (or j and k) step between messages: the body leaves 24px sideways in 150ms and the next one arrives from the other side in 250ms. Opening a message marks it read: the dot scales out and the unread count swaps with a 4px blurred number fade. Interrupting a transition cancels it and starts the next one; every finish is token-guarded. Keyboard: arrows and Home/End move between rows, Enter or → opens, Esc, ← or Backspace returns and restores focus to the row; the hidden page is inert and aria-hidden and a polite status names each page. Dock actions Next page and Back drive the same paths. The thumbnail is a 324 by 168 crop with two rows that opens a message, holds 2.6s and returns. Under prefers-reduced-motion every page change is a 150ms opacity cross-fade with no transform. Provide light Stage colours.`
 });
 
 /* v4 native layout control; shared stage owns framing and actions. */
