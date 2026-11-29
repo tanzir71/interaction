@@ -5676,24 +5676,18 @@
     "trigger": "hover",
     "tags": [
       "WebGL",
+      "pixel shader",
       "noise flow",
-      "pixel shader"
+      "photo"
     ],
     "useCases": [
       "WebGL",
-      "noise flow",
-      "pixel shader"
+      "pixel shader",
+      "photo"
     ],
     "tier": "free",
-    "desc": "Rows of pixels stream like a current",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A photograph breaks into rows of square pixels that slide at their own speeds; a current of light surges through the rows under the pointer and smears them into streaks.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -5701,13 +5695,13 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/webgl-pixel-river",
-    "thumb": "hero",
-    "module": "js/demos.image.webgl-pixel-river.js?v=ad25b30bbd",
+    "thumb": "full",
+    "module": "js/demos.image.webgl-pixel-river.js?v=f2dbbba672",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/webgl-pixel-river.json?v=0415c27dfd",
+    "sourcePreview": "registry/p/webgl-pixel-river.json?v=654f98e032",
     "assetRefs": {
-      "photo-sea": "assets/images/sea-800.webp"
+      "photo-embers": "assets/images/embers-800.webp"
     },
     "rootClass": "d-image-river-v4",
     "controls": [
@@ -5723,26 +5717,26 @@
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "group"
+      "aria": "application"
     },
     "hint": "Rows of pixels stream like a current",
-    "sourceName": "Seen on: generative identities, music visuals, digital-art covers, and immersive portfolio fields",
+    "sourceName": "Seen on: music releases, generative identities, digital-art covers and immersive portfolio heroes",
     "isNew": false,
     "photoCredits": [
       {
-        "key": "sea",
-        "asset": "photo-sea",
-        "photoId": "APJtnTolIMs",
-        "imageId": "photo-1709377058964-929af7f2d02f",
+        "key": "embers",
+        "asset": "photo-embers",
+        "photoId": "EdULlCRj-x0",
+        "imageId": "photo-1605478361938-2e562284e3d9",
         "photographer": "Pawel Czerwinski",
-        "url": "https://unsplash.com/photos/a-black-and-white-photo-of-wavy-lines-APJtnTolIMs",
+        "url": "https://unsplash.com/photos/brown-and-black-abstract-painting-EdULlCRj-x0",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       }
     ],
     "fullAssetRefs": {
-      "photo-sea": "assets/images/sea.webp"
+      "photo-embers": "assets/images/embers.webp"
     }
   },
   {
@@ -5755,23 +5749,17 @@
     "tags": [
       "WebGL",
       "fisheye",
-      "pointer easing"
+      "refraction",
+      "photo"
     ],
     "useCases": [
       "WebGL",
-      "fisheye",
-      "pointer easing"
+      "lens",
+      "photo"
     ],
     "tier": "free",
-    "desc": "A fisheye swells the grid under the pointer",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A glass fisheye drifts over wind-rippled black sand; under the pointer it swells the ripples, splits colour at its rim and casts a soft shadow on the photograph.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -5779,37 +5767,13 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/webgl-fisheye-hover",
-    "thumb": "hero",
-    "module": "js/demos.image.webgl-fisheye-hover.js?v=c0ca66a40b",
+    "thumb": "full",
+    "module": "js/demos.image.webgl-fisheye-hover.js?v=71dd3c3f3a",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/webgl-fisheye-hover.json?v=ea536658c1",
+    "sourcePreview": "registry/p/webgl-fisheye-hover.json?v=fd88ffb231",
     "assetRefs": {
-      "image-fisheye-dot-0": "assets/components/image-fisheye-dot-0.svg",
-      "image-fisheye-dot-1": "assets/components/image-fisheye-dot-1.svg",
-      "image-fisheye-dot-2": "assets/components/image-fisheye-dot-2.svg",
-      "image-fisheye-dot-3": "assets/components/image-fisheye-dot-3.svg",
-      "image-fisheye-dot-4": "assets/components/image-fisheye-dot-4.svg",
-      "image-fisheye-dot-5": "assets/components/image-fisheye-dot-5.svg",
-      "image-fisheye-dot-6": "assets/components/image-fisheye-dot-6.svg",
-      "image-fisheye-dot-13": "assets/components/image-fisheye-dot-13.svg",
-      "image-fisheye-dot-14": "assets/components/image-fisheye-dot-14.svg",
-      "image-fisheye-dot-16": "assets/components/image-fisheye-dot-16.svg",
-      "image-fisheye-dot-17": "assets/components/image-fisheye-dot-17.svg",
-      "image-fisheye-dot-18": "assets/components/image-fisheye-dot-18.svg",
-      "image-fisheye-dot-19": "assets/components/image-fisheye-dot-19.svg",
-      "image-fisheye-dot-26": "assets/components/image-fisheye-dot-26.svg",
-      "image-fisheye-dot-27": "assets/components/image-fisheye-dot-27.svg",
-      "image-fisheye-dot-30": "assets/components/image-fisheye-dot-30.svg",
-      "image-fisheye-dot-31": "assets/components/image-fisheye-dot-31.svg",
-      "image-fisheye-dot-32": "assets/components/image-fisheye-dot-32.svg",
-      "image-fisheye-dot-39": "assets/components/image-fisheye-dot-39.svg",
-      "image-fisheye-dot-40": "assets/components/image-fisheye-dot-40.svg",
-      "image-fisheye-dot-44": "assets/components/image-fisheye-dot-44.svg",
-      "image-fisheye-dot-45": "assets/components/image-fisheye-dot-45.svg",
-      "image-fisheye-dot-52": "assets/components/image-fisheye-dot-52.svg",
-      "image-fisheye-dot-58": "assets/components/image-fisheye-dot-58.svg",
-      "photo-archGrid": "assets/images/archGrid-800.webp"
+      "photo-forestDark": "assets/images/forestDark-800.webp"
     },
     "rootClass": "d-image-fisheye-v4",
     "controls": [
@@ -5825,26 +5789,26 @@
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "group"
+      "aria": "application"
     },
     "hint": "A fisheye swells the grid under the pointer",
-    "sourceName": "Seen on: art archives, product detail views, editorial image explorers, and immersive project galleries",
+    "sourceName": "Seen on: art archives, product detail views, editorial image explorers and immersive project galleries",
     "isNew": false,
     "photoCredits": [
       {
-        "key": "archGrid",
-        "asset": "photo-archGrid",
-        "photoId": "Oskm8uY1Et0",
-        "imageId": "photo-1749090445096-5e5ff72c644e",
-        "photographer": "Victoria Wang",
-        "url": "https://unsplash.com/photos/abstract-architecture-showcased-in-stark-monochrome-Oskm8uY1Et0",
+        "key": "forestDark",
+        "asset": "photo-forestDark",
+        "photoId": "uSM0tpDAF00",
+        "imageId": "photo-1550684376-d9a6fc224981",
+        "photographer": "Adrien Olichon",
+        "url": "https://unsplash.com/photos/black-sand-uSM0tpDAF00",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       }
     ],
     "fullAssetRefs": {
-      "photo-archGrid": "assets/images/archGrid.webp"
+      "photo-forestDark": "assets/images/forestDark.webp"
     }
   },
   {
@@ -5935,23 +5899,17 @@
     "tags": [
       "WebGL",
       "polar mapping",
-      "angle easing"
+      "mirror",
+      "photo"
     ],
     "useCases": [
       "WebGL",
-      "polar mapping",
-      "angle easing"
+      "polar mirror",
+      "photo"
     ],
     "tier": "free",
-    "desc": "Orbit the pointer; the mirrored wedges turn",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A long-exposure photograph of ember-coloured light folds into twelve mirrored wedges; orbit the pointer to turn the chamber and pull it in or out.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -5959,27 +5917,13 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/webgl-kaleidoscope",
-    "thumb": "hero",
-    "module": "js/demos.image.webgl-kaleidoscope.js?v=c88a5d10f6",
+    "thumb": "full",
+    "module": "js/demos.image.webgl-kaleidoscope.js?v=e057032f6e",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/webgl-kaleidoscope.json?v=b79e6f7259",
+    "sourcePreview": "registry/p/webgl-kaleidoscope.json?v=ed270120e6",
     "assetRefs": {
-      "image-kaleidoscope-8": "assets/components/image-kaleidoscope-8.svg",
-      "image-kaleidoscope-0": "assets/components/image-kaleidoscope-0.svg",
-      "image-kaleidoscope-1": "assets/components/image-kaleidoscope-1.svg",
-      "image-kaleidoscope-2": "assets/components/image-kaleidoscope-2.svg",
-      "image-kaleidoscope-5": "assets/components/image-kaleidoscope-5.svg",
-      "image-kaleidoscope-3": "assets/components/image-kaleidoscope-3.svg",
-      "image-kaleidoscope-6": "assets/components/image-kaleidoscope-6.svg",
-      "image-kaleidoscope-7": "assets/components/image-kaleidoscope-7.svg",
-      "image-kaleidoscope-9": "assets/components/image-kaleidoscope-9.svg",
-      "image-kaleidoscope-12": "assets/components/image-kaleidoscope-12.svg",
-      "image-kaleidoscope-11": "assets/components/image-kaleidoscope-11.svg",
-      "image-kaleidoscope-13": "assets/components/image-kaleidoscope-13.svg",
-      "image-kaleidoscope-10": "assets/components/image-kaleidoscope-10.svg",
-      "image-kaleidoscope-4": "assets/components/image-kaleidoscope-4.svg",
-      "photo-archGrid": "assets/images/archGrid-800.webp"
+      "photo-aurora": "assets/images/aurora-800.webp"
     },
     "rootClass": "d-assembly-kaleido-v4",
     "controls": [
@@ -5995,26 +5939,26 @@
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "button"
+      "aria": "application"
     },
     "hint": "Orbit the pointer; the mirrored wedges turn",
-    "sourceName": "Seen on: fashion films, festival identities, album microsites, and generative art portfolios",
+    "sourceName": "Seen on: fashion films, festival identities, album microsites and generative art portfolios",
     "isNew": false,
     "photoCredits": [
       {
-        "key": "archGrid",
-        "asset": "photo-archGrid",
-        "photoId": "Oskm8uY1Et0",
-        "imageId": "photo-1749090445096-5e5ff72c644e",
-        "photographer": "Victoria Wang",
-        "url": "https://unsplash.com/photos/abstract-architecture-showcased-in-stark-monochrome-Oskm8uY1Et0",
+        "key": "aurora",
+        "asset": "photo-aurora",
+        "photoId": "pIeiJFp59BU",
+        "imageId": "photo-1624475817899-44311a611946",
+        "photographer": "Marek Piwnicki",
+        "url": "https://unsplash.com/photos/orange-and-black-light-streaks-pIeiJFp59BU",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       }
     ],
     "fullAssetRefs": {
-      "photo-archGrid": "assets/images/archGrid.webp"
+      "photo-aurora": "assets/images/aurora.webp"
     }
   },
   {
@@ -6027,23 +5971,17 @@
     "tags": [
       "WebGL",
       "vertex displacement",
-      "indexed mesh"
+      "indexed mesh",
+      "photo"
     ],
     "useCases": [
       "WebGL",
       "vertex displacement",
-      "indexed mesh"
+      "photo"
     ],
     "tier": "free",
-    "desc": "The mesh tilts and waves under the pointer",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A photographic print floats on a finely divided mesh: travelling waves lift it, the pointer drops ripples into it, and light rakes across every crest.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -6051,17 +5989,13 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/webgl-vertex-wave",
-    "thumb": "hero",
-    "module": "js/demos.image.webgl-vertex-wave.js?v=f2e00f501f",
+    "thumb": "full",
+    "module": "js/demos.image.webgl-vertex-wave.js?v=fb2ca1f930",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/webgl-vertex-wave.json?v=9a9b7730ea",
+    "sourcePreview": "registry/p/webgl-vertex-wave.json?v=90d33f5b2b",
     "assetRefs": {
-      "image-vertex-wave-0": "assets/components/image-vertex-wave-0.svg",
-      "image-vertex-wave-1": "assets/components/image-vertex-wave-1.svg",
-      "image-vertex-wave-2": "assets/components/image-vertex-wave-2.svg",
-      "image-vertex-wave-3": "assets/components/image-vertex-wave-3.svg",
-      "photo-sea": "assets/images/sea-800.webp"
+      "photo-roses": "assets/images/roses-800.webp"
     },
     "rootClass": "d-image-vertex-v4",
     "controls": [
@@ -6077,26 +6011,26 @@
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "button"
+      "aria": "application"
     },
     "hint": "The mesh tilts and waves under the pointer",
-    "sourceName": "Seen on: digital fashion editorials, album artwork, architecture portfolios, and immersive product launches",
+    "sourceName": "Seen on: digital fashion editorials, album artwork, architecture portfolios and immersive product launches",
     "isNew": false,
     "photoCredits": [
       {
-        "key": "sea",
-        "asset": "photo-sea",
-        "photoId": "APJtnTolIMs",
-        "imageId": "photo-1709377058964-929af7f2d02f",
+        "key": "roses",
+        "asset": "photo-roses",
+        "photoId": "DQ2lqx_6RD0",
+        "imageId": "photo-1708457753320-02e52a276a80",
         "photographer": "Pawel Czerwinski",
-        "url": "https://unsplash.com/photos/a-black-and-white-photo-of-wavy-lines-APJtnTolIMs",
+        "url": "https://unsplash.com/photos/a-black-and-red-background-with-a-curved-design-DQ2lqx_6RD0",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       }
     ],
     "fullAssetRefs": {
-      "photo-sea": "assets/images/sea.webp"
+      "photo-roses": "assets/images/roses.webp"
     }
   },
   {
@@ -6847,7 +6781,8 @@
     "tags": [
       "canvas",
       "particles",
-      "hologram"
+      "hologram",
+      "additive light"
     ],
     "useCases": [
       "canvas",
@@ -6855,15 +6790,8 @@
       "hologram"
     ],
     "tier": "free",
-    "desc": "Particles of the wordmark scatter and reform",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      280,
-      168
-    ],
+    "desc": "A projector puck throws the wordmark Halcyon into the air as thousands of points of light; the pointer scatters them like a hand through a hologram and they drift home.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -6871,16 +6799,12 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/webgl-hologram-particles",
-    "thumb": "hero",
-    "module": "js/demos.image.webgl-hologram-particles.js?v=30e9b86c6a",
+    "thumb": "full",
+    "module": "js/demos.image.webgl-hologram-particles.js?v=070c138fcb",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/webgl-hologram-particles.json?v=dc737253fb",
-    "assetRefs": {
-      "image-hologram-0": "assets/components/image-hologram-0.svg",
-      "image-hologram-1": "assets/components/image-hologram-1.svg",
-      "image-hologram-2": "assets/components/image-hologram-2.svg"
-    },
+    "sourcePreview": "registry/p/webgl-hologram-particles.json?v=0a6c9e49b3",
+    "assetRefs": {},
     "rootClass": "d-assembly-hologram-v4",
     "controls": [
       {
@@ -6895,10 +6819,10 @@
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "button"
+      "aria": "application"
     },
     "hint": "Particles of the wordmark scatter and reform",
-    "sourceName": "Seen on: hologram-particles.vercel.app",
+    "sourceName": "Seen on: product launch keynotes, event identities, music artwork and sci-fi interface reels",
     "isNew": false
   },
   {
@@ -6911,7 +6835,8 @@
     "tags": [
       "canvas",
       "network",
-      "signals"
+      "signals",
+      "additive light"
     ],
     "useCases": [
       "canvas",
@@ -6919,15 +6844,8 @@
       "signals"
     ],
     "tier": "free",
-    "desc": "A node lights its downstream cascade",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A field of neurons sits in a warm haze. Hover a cell body and it fires: comets of light run down its curved axons and every neuron they reach fires in turn.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -6935,28 +6853,12 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/webgl-neural-signals",
-    "thumb": "hero",
-    "module": "js/demos.image.webgl-neural-signals.js?v=1de232886a",
+    "thumb": "full",
+    "module": "js/demos.image.webgl-neural-signals.js?v=4dd2a08871",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/webgl-neural-signals.json?v=12a2f9c4fe",
-    "assetRefs": {
-      "image-neural-final-0": "assets/components/image-neural-final-0.svg",
-      "image-neural-final-1": "assets/components/image-neural-final-1.svg",
-      "image-neural-final-2": "assets/components/image-neural-final-2.svg",
-      "image-neural-final-3": "assets/components/image-neural-final-3.svg",
-      "image-neural-final-4": "assets/components/image-neural-final-4.svg",
-      "image-neural-final-5": "assets/components/image-neural-final-5.svg",
-      "image-neural-final-6": "assets/components/image-neural-final-6.svg",
-      "image-neural-final-7": "assets/components/image-neural-final-7.svg",
-      "image-neural-final-8": "assets/components/image-neural-final-8.svg",
-      "image-neural-final-9": "assets/components/image-neural-final-9.svg",
-      "image-neural-final-10": "assets/components/image-neural-final-10.svg",
-      "image-neural-final-11": "assets/components/image-neural-final-11.svg",
-      "image-neural-final-12": "assets/components/image-neural-final-12.svg",
-      "image-neural-final-13": "assets/components/image-neural-final-13.svg",
-      "image-neural-final-14": "assets/components/image-neural-final-14.svg"
-    },
+    "sourcePreview": "registry/p/webgl-neural-signals.json?v=a83e31118c",
+    "assetRefs": {},
     "rootClass": "d-image-neural-v4",
     "controls": [
       {
@@ -6974,7 +6876,7 @@
       "aria": "application"
     },
     "hint": "A node lights its downstream cascade",
-    "sourceName": "Seen on: Neural Network Signals by Sabo Sugi, CodePen",
+    "sourceName": "Seen on: AI product launches, research lab sites, data-platform heroes and conference identities",
     "isNew": false
   },
   {
@@ -32445,25 +32347,25 @@
   },
   {
     "id": "fx-canvas-reveal",
-    "title": "Dot Matrix Reveal",
+    "title": "Thermal Reveal",
     "category": "Image & Media",
     "group": "Effects",
     "collections": [],
     "trigger": "hover",
     "tags": [
-      "dots",
-      "extension",
-      "native",
-      "accessible",
-      "hover"
+      "WebGL",
+      "thermal",
+      "reveal",
+      "hover",
+      "photo"
     ],
     "useCases": [
       "Image & WebGL",
-      "dots",
-      "accessible"
+      "thermal",
+      "reveal"
     ],
     "tier": "free",
-    "desc": "Move across a complete dot matrix to reveal a softly animated field around the pointer. Touch and Arrow keys reach the same cells, with a static reduced-motion response.",
+    "desc": "A marble bust sits in a cold grey photograph. Wherever the pointer passes, a thermal camera view burns through in an ember palette and slowly cools back to grey.",
     "designSize": "bleed",
     "stage": {
       "theme": "dark",
@@ -32473,22 +32375,49 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/fx-canvas-reveal",
     "thumb": "full",
-    "module": "js/demos.fxext.fx-canvas-reveal.js?v=a330af3213",
+    "module": "js/demos.fxext.fx-canvas-reveal.js?v=762524ffb9",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/fx-canvas-reveal.json?v=cc5f44774b",
+    "sourcePreview": "registry/p/fx-canvas-reveal.json?v=f005551c9d",
     "assetRefs": {
-      "svg-fx-ext-1": "assets/components/fx-ext/fx-ext-1.svg"
+      "photo-portraitC2": "assets/images/portraitC2-800.webp"
     },
     "rootClass": "d-ext-fx-dots",
-    "controls": [],
+    "controls": [
+      {
+        "action": "sweep",
+        "label": "Sweep scan",
+        "ariaLabel": "Sweep a heat scan across the bust"
+      },
+      {
+        "action": "clear",
+        "label": "Cool down"
+      }
+    ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "application"
     },
-    "hint": "A dot field lights up around the pointer",
-    "sourceName": "Seen on: Aceternity Canvas Reveal Effect pattern",
-    "isNew": true
+    "hint": "A thermal view burns through under the pointer",
+    "sourceName": "Seen on: museum microsites, security and sensing products, documentary titles and photography portfolios",
+    "isNew": true,
+    "photoCredits": [
+      {
+        "key": "portraitC2",
+        "asset": "photo-portraitC2",
+        "photoId": "L2sbcLBJwOc",
+        "imageId": "photo-1581344895000-b5deedbd1660",
+        "photographer": "Birmingham Museums Trust",
+        "url": "https://unsplash.com/photos/white-ceramic-man-head-bust-L2sbcLBJwOc",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      }
+    ],
+    "fullAssetRefs": {
+      "photo-portraitC2": "assets/images/portraitC2.webp"
+    }
   },
   {
     "id": "fx-light-tunnel",

@@ -2873,10 +2873,7 @@ INTRX.meta({
     ]
   },
   "webgl-pixel-river": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -2895,26 +2892,19 @@ INTRX.meta({
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "group"
+      "aria": "application"
     },
     "useCases": [
       "WebGL",
-      "noise flow",
-      "pixel shader"
+      "pixel shader",
+      "photo"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "webgl-fisheye-hover": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -2933,20 +2923,16 @@ INTRX.meta({
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "group"
+      "aria": "application"
     },
     "useCases": [
       "WebGL",
-      "fisheye",
-      "pointer easing"
+      "lens",
+      "photo"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "webgl-static-tv": {
     "designSize": [
@@ -2987,10 +2973,7 @@ INTRX.meta({
     ]
   },
   "webgl-kaleidoscope": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -3009,26 +2992,19 @@ INTRX.meta({
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "button"
+      "aria": "application"
     },
     "useCases": [
       "WebGL",
-      "polar mapping",
-      "angle easing"
+      "polar mirror",
+      "photo"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "webgl-vertex-wave": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -3047,20 +3023,16 @@ INTRX.meta({
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "button"
+      "aria": "application"
     },
     "useCases": [
       "WebGL",
       "vertex displacement",
-      "indexed mesh"
+      "photo"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "image-slice-hover": {
     "designSize": [
@@ -3365,10 +3337,7 @@ INTRX.meta({
     ]
   },
   "webgl-hologram-particles": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -3387,7 +3356,7 @@ INTRX.meta({
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "button"
+      "aria": "application"
     },
     "useCases": [
       "canvas",
@@ -3395,18 +3364,11 @@ INTRX.meta({
       "hologram"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      280,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "webgl-neural-signals": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -3433,12 +3395,8 @@ INTRX.meta({
       "signals"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "painterly-smear": {
     "designSize": [
@@ -16775,21 +16733,32 @@ INTRX.meta({
       "overflow": "clip"
     },
     "trigger": "hover",
-    "controls": [],
+    "controls": [
+      {
+        "action": "sweep",
+        "label": "Sweep scan",
+        "ariaLabel": "Sweep a heat scan across the bust"
+      },
+      {
+        "action": "clear",
+        "label": "Cool down"
+      }
+    ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "application"
     },
-    "tier": "free",
-    "thumb": "full",
     "useCases": [
       "Image & WebGL",
-      "dots",
-      "accessible"
+      "thermal",
+      "reveal"
     ],
+    "tier": "free",
+    "thumb": "full",
+    "addedAt": "2026-11",
     "origin": "extension",
-    "isNew": true,
-    "addedAt": "2026-11"
+    "isNew": true
   },
   "fx-light-tunnel": {
     "designSize": "bleed",
