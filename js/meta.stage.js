@@ -3438,8 +3438,8 @@ INTRX.meta({
   },
   "svg-path-draw-hover": {
     "designSize": [
-      480,
-      360
+      720,
+      440
     ],
     "stage": {
       "theme": "dark",
@@ -3449,7 +3449,7 @@ INTRX.meta({
     "controls": [
       {
         "action": "activate",
-        "label": "Hover"
+        "label": "Draw route"
       },
       {
         "action": "reset",
@@ -3470,15 +3470,12 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      112
+      300,
+      200
     ]
   },
   "svg-blob-morph": {
-    "designSize": [
-      480,
-      360
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -3507,10 +3504,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      260,
-      208
-    ]
+    "thumbDesignSize": "bleed"
   },
   "svg-squiggle-underline": {
     "designSize": [
@@ -3703,10 +3697,7 @@ INTRX.meta({
     ]
   },
   "svg-topographic-drift": {
-    "designSize": [
-      480,
-      360
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -3735,10 +3726,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      332,
-      184
-    ]
+    "thumbDesignSize": "bleed"
   },
   "svg-circuit-pulse": {
     "designSize": [
@@ -3856,8 +3844,8 @@ INTRX.meta({
   },
   "css3d-card-flip-grid": {
     "designSize": [
-      480,
-      440
+      840,
+      460
     ],
     "stage": {
       "theme": "dark",
@@ -3888,14 +3876,14 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      192,
-      144
+      324,
+      232
     ]
   },
   "css3d-book-page": {
     "designSize": [
-      480,
-      440
+      720,
+      460
     ],
     "stage": {
       "theme": "dark",
@@ -3930,8 +3918,8 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      208,
-      152
+      312,
+      222
     ]
   },
   "css3d-carousel-cylinder": {
@@ -4092,10 +4080,7 @@ INTRX.meta({
     ]
   },
   "webgl-point-globe": {
-    "designSize": [
-      520,
-      440
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -4104,7 +4089,7 @@ INTRX.meta({
     "controls": [
       {
         "action": "activate",
-        "label": "Drag"
+        "label": "Next lane"
       },
       {
         "action": "reset",
@@ -4119,21 +4104,15 @@ INTRX.meta({
     "useCases": [
       "WebGL",
       "point cloud",
-      "shader"
+      "great-circle arcs"
     ],
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      180,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "webgl-wobbly-sphere": {
-    "designSize": [
-      480,
-      440
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -4142,7 +4121,7 @@ INTRX.meta({
     "controls": [
       {
         "action": "activate",
-        "label": "Hover"
+        "label": "Poke"
       },
       {
         "action": "reset",
@@ -4162,10 +4141,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      168,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "css3d-depth-hero": {
     "designSize": [
@@ -18152,10 +18128,7 @@ INTRX.meta({
     "addedAt": "2026-11"
   },
   "3d-pin": {
-    "designSize": [
-      640,
-      520
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -18163,26 +18136,28 @@ INTRX.meta({
     "trigger": "hover",
     "controls": [
       {
+        "action": "activate",
+        "label": "Next place"
+      },
+      {
         "action": "toggle",
-        "label": "Pin"
+        "label": "Save"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "group"
     },
     "tier": "free",
     "thumb": "hero",
-    "thumbDesignSize": [
-      324,
-      160
-    ],
+    "thumbDesignSize": "bleed",
     "origin": "extension",
     "isNew": true,
     "useCases": [
       "3D & Perspective",
-      "pin",
-      "accessible"
+      "map",
+      "preview card"
     ],
     "addedAt": "2026-11"
   },
