@@ -4,15 +4,15 @@ The September 2026 expansion adds **16 original, dependency-free studies** based
 
 | New pattern | Reference | Implementation |
 |---|---|---|
-| Inertial Dot Field | [React Bits: Dot Grid](https://reactbits.dev/backgrounds/dot-grid) | Canvas dots, damped springs, radial click impulse |
+| Inertial Dot Field | [React Bits: Dot Grid](https://reactbits.dev/backgrounds/dot-grid) | Canvas lattice of spring dots, lamp pool and energy colouring, radial click and idle waves |
 | Reactive Threads | [React Bits: Threads](https://reactbits.dev/backgrounds/threads) | Continuous line field with a local falloff |
-| Tactile Ballpit | [React Bits: Ballpit](https://reactbits.dev/backgrounds/ballpit) | 2D spheres with gravity and pairwise collisions |
+| Bead Pit (was Tactile Ballpit) | [React Bits: Ballpit](https://reactbits.dev/backgrounds/ballpit) | Emissive beads with gravity and pairwise collisions; rebuilt from the behaviour only in M15d |
 | Ripple Grid | [React Bits: Ripple Grid](https://reactbits.dev/backgrounds/ripple-grid) | Canvas lattice displaced by radial waves |
 | Magnetic Line Field | [React Bits: Magnet Lines](https://reactbits.dev/animations/magnet-lines) | Needles oriented toward pointer position |
-| Fading Pixel Trail | [React Bits: Pixel Trail](https://reactbits.dev/animations/pixel-trail) | Quantized stamps with independent decay |
-| Elastic Ribbons | [React Bits: Ribbons](https://reactbits.dev/animations/ribbons) | Five chains with different damping rates |
-| Contour Mesh Surface | [Paper Shaders](https://shaders.paper.design) | Canvas contour study of material deformation; not a shader |
-| Perspective Warp | [Magic UI: Warp Background](https://magicui.design/docs/components/warp-background) | Nested perspective frames and a movable vanishing point |
+| Backlit Mosaic (was Fading Pixel Trail) | [React Bits: Pixel Trail](https://reactbits.dev/animations/pixel-trail) | Glass tiles that store heat and cool at their own rate; rebuilt from the behaviour only in M18 |
+| Satin Streamers (was Elastic Ribbons) | [React Bits: Ribbons](https://reactbits.dev/animations/ribbons) | Four WebGL-shaded satin bands on Verlet chains with self-shadow; rebuilt from the behaviour only in M18 |
+| Contour Mesh | [Paper Shaders](https://shaders.paper.design) | WebGL height field with antialiased contour lines and a fogged horizon; original code |
+| Perspective Warp | [Magic UI: Warp Background](https://magicui.design/docs/components/warp-background) | Canvas panelled corridor in true perspective with a movable vanishing point; original code |
 | Converging Paths | [Aceternity: Google Gemini Effect](https://ui.aceternity.com/components/google-gemini-effect) | Local scroll mapped to five SVG stroke lengths |
 | Path Follower | [Motion: SVG animation](https://motion.dev/docs/react-svg-animation) | Native range input and SVG path geometry |
 | Pointer Mask Reveal | [Aceternity: SVG Mask Effect](https://ui.aceternity.com/components/svg-mask-effect) | CSS circular clipping, pointer and keyboard control |

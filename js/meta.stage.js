@@ -8652,10 +8652,7 @@ INTRX.meta({
     "addedAt": "2026-11"
   },
   "conway-life-fade": {
-    "designSize": [
-      400,
-      472
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -8671,8 +8668,9 @@ INTRX.meta({
         "label": "Step once"
       },
       {
-        "action": "reset",
-        "label": "Restart"
+        "action": "reseed",
+        "label": "Reseed",
+        "ariaLabel": "Seed a new colony"
       }
     ],
     "a11y": {
@@ -8686,12 +8684,8 @@ INTRX.meta({
       "generative"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "audio-reactive-bars": {
     "designSize": [
@@ -12326,10 +12320,7 @@ INTRX.meta({
     "addedAt": "2026-11"
   },
   "showcase-dot-field": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -12338,7 +12329,13 @@ INTRX.meta({
     "controls": [
       {
         "action": "play",
-        "label": "Move"
+        "label": "Move",
+        "ariaLabel": "Sweep the lamp across the field"
+      },
+      {
+        "action": "wave",
+        "label": "Wave",
+        "ariaLabel": "Send a ring wave through the field"
       }
     ],
     "a11y": {
@@ -12352,13 +12349,9 @@ INTRX.meta({
       "spring"
     ],
     "tier": "free",
-    "thumb": "hero",
+    "thumb": "full",
     "addedAt": "2026-11",
-    "caption": "Drag to send a wave",
-    "thumbDesignSize": [
-      324,
-      168
-    ]
+    "caption": "Click to send a wave"
   },
   "showcase-threads": {
     "designSize": [
@@ -12491,10 +12484,7 @@ INTRX.meta({
     ]
   },
   "showcase-pixel-trail": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -12503,7 +12493,13 @@ INTRX.meta({
     "controls": [
       {
         "action": "play",
-        "label": "Draw"
+        "label": "Draw",
+        "ariaLabel": "Draw a figure of light across the tiles"
+      },
+      {
+        "action": "flare",
+        "label": "Flare",
+        "ariaLabel": "Flare a patch of tiles"
       }
     ],
     "a11y": {
@@ -12517,18 +12513,11 @@ INTRX.meta({
       "trail"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      324,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "showcase-ribbons": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -12537,7 +12526,13 @@ INTRX.meta({
     "controls": [
       {
         "action": "play",
-        "label": "Move"
+        "label": "Move",
+        "ariaLabel": "Sweep the streamers through a wide loop"
+      },
+      {
+        "action": "flare",
+        "label": "Flare",
+        "ariaLabel": "Flare the streamers outward"
       }
     ],
     "a11y": {
@@ -12546,23 +12541,16 @@ INTRX.meta({
       "aria": "region"
     },
     "useCases": [
-      "canvas",
+      "webgl",
       "pointer",
-      "spring"
+      "cloth"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      324,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "showcase-mesh-surface": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -12571,7 +12559,13 @@ INTRX.meta({
     "controls": [
       {
         "action": "play",
-        "label": "Move"
+        "label": "Move",
+        "ariaLabel": "Sweep the hill across the dunes"
+      },
+      {
+        "action": "pulse",
+        "label": "Pulse",
+        "ariaLabel": "Send a pulse across the dunes"
       }
     ],
     "a11y": {
@@ -12580,23 +12574,16 @@ INTRX.meta({
       "aria": "region"
     },
     "useCases": [
-      "canvas",
+      "webgl",
       "pointer",
-      "surface"
+      "terrain"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      324,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "showcase-warp-tunnel": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -12605,7 +12592,13 @@ INTRX.meta({
     "controls": [
       {
         "action": "play",
-        "label": "Move"
+        "label": "Move",
+        "ariaLabel": "Swing the corridor left and right"
+      },
+      {
+        "action": "warp",
+        "label": "Warp",
+        "ariaLabel": "Throw the corridor into warp"
       }
     ],
     "a11y": {
@@ -12619,12 +12612,8 @@ INTRX.meta({
       "depth"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      324,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "showcase-converging-paths": {
     "designSize": [

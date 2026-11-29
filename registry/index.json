@@ -17063,15 +17063,8 @@
       "generative"
     ],
     "tier": "free",
-    "desc": "Conway’s rules run on a 32×20 grid while dead cells retain a short phosphor afterglow. Pointer drawing writes live cells directly into the simulation instead of applying a decorative overlay.",
-    "designSize": [
-      400,
-      472
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Conway’s rules run full-bleed over a wall of glass sockets. Cells are born white-hot, cool through amber and the accent into ember as they age, and leave a fading afterglow when they die. A glider gun, pulsars and a pentadecathlon seed the colony, fresh soups land when it goes quiet, and dragging writes living cells straight into the simulation.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -17079,11 +17072,11 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/conway-life-fade",
-    "thumb": "hero",
-    "module": "js/demos.ambient.conway-life-fade.js?v=50f0f50161",
+    "thumb": "full",
+    "module": "js/demos.ambient.conway-life-fade.js?v=c7fd5ddb5b",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/conway-life-fade.json?v=e60ec31127",
+    "sourcePreview": "registry/p/conway-life-fade.json?v=7d906f9d5a",
     "assetRefs": {},
     "rootClass": "d-ambient-cell-life-v4",
     "controls": [
@@ -17096,8 +17089,9 @@
         "label": "Step once"
       },
       {
-        "action": "reset",
-        "label": "Restart"
+        "action": "reseed",
+        "label": "Reseed",
+        "ariaLabel": "Seed a new colony"
       }
     ],
     "a11y": {
@@ -24167,15 +24161,8 @@
       "spring"
     ],
     "tier": "free",
-    "desc": "A precise dot lattice yields around the pointer with damped spring inertia. Click emits a radial impulse; each dot returns to its original position.",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      324,
-      168
-    ],
+    "desc": "A dense lattice of dots on damped springs fills the stage under a warm lamp that follows the pointer. Dots shy away from it and spring back with inertia, and a click sends a ring wave through the field; every dot heats from grey through the accent to white as it moves, so motion reads as light.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -24183,17 +24170,23 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/showcase-dot-field",
-    "thumb": "hero",
-    "module": "registry/m/showcase-dot-field.js?v=8371e94ab5",
+    "thumb": "full",
+    "module": "registry/m/showcase-dot-field.js?v=2a7472b0f9",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/showcase-dot-field.json?v=c329f5372a",
+    "sourcePreview": "registry/p/showcase-dot-field.json?v=e7d6d797cb",
     "assetRefs": {},
     "rootClass": "d-showcase-dots",
     "controls": [
       {
         "action": "play",
-        "label": "Move"
+        "label": "Move",
+        "ariaLabel": "Sweep the lamp across the field"
+      },
+      {
+        "action": "wave",
+        "label": "Wave",
+        "ariaLabel": "Send a ring wave through the field"
       }
     ],
     "a11y": {
@@ -24201,7 +24194,7 @@
       "reducedMotion": true,
       "aria": "region"
     },
-    "hint": "Drag to send a wave",
+    "hint": "Click to send a wave",
     "sourceName": "React Bits / Dot Grid",
     "isNew": false
   },
@@ -24433,7 +24426,7 @@
   },
   {
     "id": "showcase-pixel-trail",
-    "title": "Fading Pixel Trail",
+    "title": "Backlit Mosaic",
     "category": "Cursor & Hover",
     "group": "Effects",
     "collections": [
@@ -24451,15 +24444,8 @@
       "trail"
     ],
     "tier": "free",
-    "desc": "A quantized pointer trail leaves crisp square cells that fade at independent rates. Stamps overlap naturally, with no DOM elements created during pointer movement.",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      324,
-      168
-    ],
+    "desc": "A wall of smoky glass tiles is lit from behind wherever the pointer passes. Each tile flares white, cools through amber and the accent into a dying ember at its own pace, and blooms into its neighbours while it burns; a click flares a whole patch of the wall.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -24467,17 +24453,23 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/showcase-pixel-trail",
-    "thumb": "hero",
-    "module": "registry/m/showcase-pixel-trail.js?v=b4ee524750",
+    "thumb": "full",
+    "module": "registry/m/showcase-pixel-trail.js?v=3f8a7e7f8c",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/showcase-pixel-trail.json?v=bb753140c4",
+    "sourcePreview": "registry/p/showcase-pixel-trail.json?v=8b88f16653",
     "assetRefs": {},
     "rootClass": "d-showcase-pixels",
     "controls": [
       {
         "action": "play",
-        "label": "Draw"
+        "label": "Draw",
+        "ariaLabel": "Draw a figure of light across the tiles"
+      },
+      {
+        "action": "flare",
+        "label": "Flare",
+        "ariaLabel": "Flare a patch of tiles"
       }
     ],
     "a11y": {
@@ -24491,7 +24483,7 @@
   },
   {
     "id": "showcase-ribbons",
-    "title": "Elastic Ribbons",
+    "title": "Satin Streamers",
     "category": "Cursor & Hover",
     "group": "Effects",
     "collections": [
@@ -24499,25 +24491,18 @@
     ],
     "trigger": "hover",
     "tags": [
-      "canvas",
+      "webgl",
       "pointer",
-      "spring"
+      "cloth"
     ],
     "useCases": [
-      "canvas",
+      "webgl",
       "pointer",
-      "spring"
+      "cloth"
     ],
     "tier": "free",
-    "desc": "Five trailing lines follow a chain of damped positions. Each strand uses a slightly different response, creating a layered ribbon that stretches during quick movements and settles smoothly.",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      324,
-      168
-    ],
+    "desc": "Four satin streamers ride a small brass ring that follows the pointer. They trail its path, flutter, twist along their length and gather in tight turns, catching a warm key light with a satin sheen, sharp glints and an ember rim, and they cast soft shadows on each other and the backdrop. Idle, the ring loops slowly so the streamers spiral on their own.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -24525,17 +24510,23 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/showcase-ribbons",
-    "thumb": "hero",
-    "module": "registry/m/showcase-ribbons.js?v=a97c26695c",
+    "thumb": "full",
+    "module": "registry/m/showcase-ribbons.js?v=9ede85a7cf",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/showcase-ribbons.json?v=3afb9f1107",
+    "sourcePreview": "registry/p/showcase-ribbons.json?v=06312e48dd",
     "assetRefs": {},
     "rootClass": "d-showcase-ribbons",
     "controls": [
       {
         "action": "play",
-        "label": "Move"
+        "label": "Move",
+        "ariaLabel": "Sweep the streamers through a wide loop"
+      },
+      {
+        "action": "flare",
+        "label": "Flare",
+        "ariaLabel": "Flare the streamers outward"
       }
     ],
     "a11y": {
@@ -24557,25 +24548,18 @@
     ],
     "trigger": "hover",
     "tags": [
-      "canvas",
+      "webgl",
       "pointer",
-      "surface"
+      "terrain"
     ],
     "useCases": [
-      "canvas",
+      "webgl",
       "pointer",
-      "surface"
+      "terrain"
     ],
     "tier": "free",
-    "desc": "A sculptural contour surface folds in response to pointer position. This lightweight Canvas 2D study translates the reference’s material movement into fine orange and graphite linework rather than reproducing its shader.",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      324,
-      168
-    ],
+    "desc": "A field of dark glass dunes runs to a warm horizon, lit low from behind so every ridge catches a rim of light. Glowing contour lines trace the height of the surface and burn brighter around the pointer, which raises a hill wherever it goes; a click sends a pulse rolling out across the dunes.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -24583,17 +24567,23 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/showcase-mesh-surface",
-    "thumb": "hero",
-    "module": "registry/m/showcase-mesh-surface.js?v=b41de5285e",
+    "thumb": "full",
+    "module": "registry/m/showcase-mesh-surface.js?v=0856b3a4d0",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/showcase-mesh-surface.json?v=4fd70d7c45",
+    "sourcePreview": "registry/p/showcase-mesh-surface.json?v=ee5640fc2d",
     "assetRefs": {},
     "rootClass": "d-showcase-mesh",
     "controls": [
       {
         "action": "play",
-        "label": "Move"
+        "label": "Move",
+        "ariaLabel": "Sweep the hill across the dunes"
+      },
+      {
+        "action": "pulse",
+        "label": "Pulse",
+        "ariaLabel": "Send a pulse across the dunes"
       }
     ],
     "a11y": {
@@ -24625,15 +24615,8 @@
       "depth"
     ],
     "tier": "free",
-    "desc": "Nested wire rectangles travel out of a shared vanishing point. Pointer position shifts the perspective, while a brief click impulse changes the speed of the tunnel.",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      324,
-      168
-    ],
+    "desc": "A panelled corridor runs toward a hot white exit, its ceiling lamps passing overhead and mirrored in a glossy floor while accent light strips carry pulses toward you. The corridor bends toward the pointer, and pressing throws it into warp: the lamps and seams stretch into streaks of light.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -24641,17 +24624,23 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/showcase-warp-tunnel",
-    "thumb": "hero",
-    "module": "registry/m/showcase-warp-tunnel.js?v=adf0aee679",
+    "thumb": "full",
+    "module": "registry/m/showcase-warp-tunnel.js?v=c6f9200727",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/showcase-warp-tunnel.json?v=380f407cff",
+    "sourcePreview": "registry/p/showcase-warp-tunnel.json?v=af997cbd74",
     "assetRefs": {},
     "rootClass": "d-showcase-warp",
     "controls": [
       {
         "action": "play",
-        "label": "Move"
+        "label": "Move",
+        "ariaLabel": "Swing the corridor left and right"
+      },
+      {
+        "action": "warp",
+        "label": "Warp",
+        "ariaLabel": "Throw the corridor into warp"
       }
     ],
     "a11y": {
