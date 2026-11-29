@@ -1068,10 +1068,7 @@ INTRX.meta({
     ]
   },
   "cursor-drag-ghost": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -1101,8 +1098,8 @@ INTRX.meta({
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "cursor-eyes-follow": {
@@ -1486,10 +1483,7 @@ INTRX.meta({
     ]
   },
   "cursor-pull-distort": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -1511,23 +1505,20 @@ INTRX.meta({
       "aria": "group"
     },
     "useCases": [
-      "clip-path",
-      "polygon",
+      "mesh warp",
+      "WebGL",
       "spring"
     ],
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ]
   },
   "cursor-shadow-parallax": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -1556,10 +1547,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "custom-cursor": {
     "designSize": [
@@ -4571,10 +4559,7 @@ INTRX.meta({
     ]
   },
   "inertia-window-drag": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -4603,10 +4588,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "magnet-snap-grid": {
     "designSize": [
@@ -11744,10 +11726,7 @@ INTRX.meta({
     ]
   },
   "zippo-flame": {
-    "designSize": [
-      400,
-      480
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -11780,10 +11759,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "torn-paper-edge": {
     "designSize": [
@@ -11824,10 +11800,7 @@ INTRX.meta({
     ]
   },
   "wax-seal-stamp": {
-    "designSize": [
-      400,
-      480
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -11856,10 +11829,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "op1-panel": {
     "designSize": [

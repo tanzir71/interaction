@@ -2258,14 +2258,11 @@
       "inertia"
     ],
     "tier": "free",
-    "desc": "Throw the card; a ghost marks where it came from",
-    "designSize": [
-      400,
-      320
-    ],
+    "desc": "Throw the photo card; a ghost holds its place and echoes trace the path",
+    "designSize": "bleed",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ],
     "stage": {
       "theme": "dark",
@@ -2275,12 +2272,12 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/cursor-drag-ghost",
     "thumb": "hero",
-    "module": "js/demos.cursor.drag-ghost.js?v=766def5aa5",
+    "module": "js/demos.cursor.drag-ghost.js?v=4fdf893268",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/cursor-drag-ghost.json?v=a3a96c4bb9",
+    "sourcePreview": "registry/p/cursor-drag-ghost.json?v=551fb33915",
     "assetRefs": {
-      "layout2-carousel-pointer": "assets/components/layout2-carousel-pointer.svg"
+      "photo-roses": "assets/images/roses-800.webp"
     },
     "rootClass": "d-ghost",
     "controls": [
@@ -2299,8 +2296,24 @@
       "aria": "group"
     },
     "hint": "Throw the card; a ghost marks where it came from",
-    "sourceName": "Seen on: experimental product configurators, playful studio archives, motion-heavy portfolio object browsers",
-    "isNew": false
+    "sourceName": "Seen on: design-tool canvases, moodboards, file managers, and drag-and-drop media libraries",
+    "isNew": false,
+    "photoCredits": [
+      {
+        "key": "roses",
+        "asset": "photo-roses",
+        "photoId": "DQ2lqx_6RD0",
+        "imageId": "photo-1708457753320-02e52a276a80",
+        "photographer": "Pawel Czerwinski",
+        "url": "https://unsplash.com/photos/a-black-and-red-background-with-a-curved-design-DQ2lqx_6RD0",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      }
+    ],
+    "fullAssetRefs": {
+      "photo-roses": "assets/images/roses.webp"
+    }
   },
   {
     "id": "cursor-eyes-follow",
@@ -2990,24 +3003,21 @@
     "collections": [],
     "trigger": "drag",
     "tags": [
-      "clip-path",
-      "polygon",
+      "mesh warp",
+      "WebGL",
       "spring"
     ],
     "useCases": [
-      "clip-path",
-      "polygon",
+      "mesh warp",
+      "WebGL",
       "spring"
     ],
     "tier": "free",
-    "desc": "Tug the edge; the card stretches toward you",
-    "designSize": [
-      400,
-      320
-    ],
+    "desc": "Grab the poster anywhere and pull; the print stretches, catches the light and springs back",
+    "designSize": "bleed",
     "thumbDesignSize": [
-      240,
-      168
+      300,
+      200
     ],
     "stage": {
       "theme": "dark",
@@ -3017,13 +3027,12 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/cursor-pull-distort",
     "thumb": "hero",
-    "module": "js/demos.cursor.pull-distort.js?v=6fa179e534",
+    "module": "js/demos.cursor.pull-distort.js?v=d9d5270d8a",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/cursor-pull-distort.json?v=e66ebbc9e1",
+    "sourcePreview": "registry/p/cursor-pull-distort.json?v=b437ff7f47",
     "assetRefs": {
-      "pointer-pull-card": "assets/components/pointer-pull-card.svg",
-      "pointer-pull-pointer": "assets/components/gallery-clip-pointer.svg"
+      "photo-fire": "assets/images/fire-800.webp"
     },
     "rootClass": "d-pull",
     "controls": [
@@ -3042,8 +3051,24 @@
       "aria": "group"
     },
     "hint": "Tug the edge; the card stretches toward you",
-    "sourceName": "Seen on: experimental campaign cards, fashion lookbooks, tactile agency case-study grids",
-    "isNew": false
+    "sourceName": "Seen on: exhibition sites, fashion lookbooks, campaign landing pages, and tactile agency portfolios",
+    "isNew": false,
+    "photoCredits": [
+      {
+        "key": "fire",
+        "asset": "photo-fire",
+        "photoId": "kNx8H8ScHDk",
+        "imageId": "photo-1561211950-8b1eb6114d6a",
+        "photographer": "Pawel Czerwinski",
+        "url": "https://unsplash.com/photos/orange-and-black-fluid-abstract-painting-kNx8H8ScHDk",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      }
+    ],
+    "fullAssetRefs": {
+      "photo-fire": "assets/images/fire.webp"
+    }
   },
   {
     "id": "cursor-shadow-parallax",
@@ -3063,15 +3088,9 @@
       "parallax"
     ],
     "tier": "free",
-    "desc": "The light follows you and the shadow swings away",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Move the lamp; the pass and the token cast shadows that swing, stretch and soften with height",
+    "designSize": "bleed",
+    "thumbDesignSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -3080,12 +3099,13 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/cursor-shadow-parallax",
     "thumb": "hero",
-    "module": "js/demos.cursor.shadow-parallax.js?v=608368a6fa",
+    "module": "js/demos.cursor.shadow-parallax.js?v=ed8bc3c48f",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/cursor-shadow-parallax.json?v=21d173a65b",
+    "sourcePreview": "registry/p/cursor-shadow-parallax.json?v=5237d61b92",
     "assetRefs": {
-      "pointer-shadow-light": "assets/components/pointer-shadow-light.svg"
+      "photo-rain": "assets/images/rain-800.webp",
+      "photo-portraitC2": "assets/images/portraitC2-800.webp"
     },
     "rootClass": "d-shadow",
     "controls": [
@@ -3104,8 +3124,36 @@
       "aria": "group"
     },
     "hint": "The light follows you and the shadow swings away",
-    "sourceName": "Seen on: tactile product cards, material studies, dimensional portfolio covers",
-    "isNew": false
+    "sourceName": "Seen on: tactile product cards, membership and ticket pages, material studies, and dimensional portfolio covers",
+    "isNew": false,
+    "photoCredits": [
+      {
+        "key": "rain",
+        "asset": "photo-rain",
+        "photoId": "zgA8aaDng5w",
+        "imageId": "photo-1698067929252-5821e0c4b874",
+        "photographer": "Heather Green",
+        "url": "https://unsplash.com/photos/a-piece-of-black-paper-that-has-been-wrinkled-zgA8aaDng5w",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      },
+      {
+        "key": "portraitC2",
+        "asset": "photo-portraitC2",
+        "photoId": "L2sbcLBJwOc",
+        "imageId": "photo-1581344895000-b5deedbd1660",
+        "photographer": "Birmingham Museums Trust",
+        "url": "https://unsplash.com/photos/white-ceramic-man-head-bust-L2sbcLBJwOc",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      }
+    ],
+    "fullAssetRefs": {
+      "photo-rain": "assets/images/rain.webp",
+      "photo-portraitC2": "assets/images/portraitC2.webp"
+    }
   },
   {
     "id": "custom-cursor",
@@ -9165,15 +9213,9 @@
       "boundary bounce"
     ],
     "tier": "free",
-    "desc": "Throw the window; it rebounds off the edges",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Throw an app window across the desktop; it lifts, glides with momentum and rebounds off the edges",
+    "designSize": "bleed",
+    "thumbDesignSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -9182,12 +9224,13 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/inertia-window-drag",
     "thumb": "hero",
-    "module": "js/demos.physics.inertia-window-drag.js?v=240567a03e",
+    "module": "js/demos.physics.inertia-window-drag.js?v=f6cc852ab2",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/inertia-window-drag.json?v=61214b63d7",
+    "sourcePreview": "registry/p/inertia-window-drag.json?v=71cde4bd33",
     "assetRefs": {
-      "physics-inertia-window": "assets/components/physics-inertia-window.svg"
+      "photo-forestBlue": "assets/images/forestBlue-800.webp",
+      "photo-milkyway": "assets/images/milkyway-800.webp"
     },
     "rootClass": "d-inertia",
     "controls": [
@@ -9206,8 +9249,36 @@
       "aria": "group"
     },
     "hint": "Throw the window; it rebounds off the edges",
-    "sourceName": "Seen on: desktop metaphors, draggable portfolios, spatial dashboards, and playful modal systems",
-    "isNew": false
+    "sourceName": "Seen on: desktop metaphors, draggable portfolios, spatial dashboards, and playful window managers",
+    "isNew": false,
+    "photoCredits": [
+      {
+        "key": "forestBlue",
+        "asset": "photo-forestBlue",
+        "photoId": "7W3X1dAuKqg",
+        "imageId": "photo-1668455199701-284281127a87",
+        "photographer": "Milad Fakurian",
+        "url": "https://unsplash.com/photos/dark-metallic-curved-abstract-shapes-7W3X1dAuKqg",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      },
+      {
+        "key": "milkyway",
+        "asset": "photo-milkyway",
+        "photoId": "6adJJmewoUg",
+        "imageId": "photo-1594565295818-2e042ddaf6e5",
+        "photographer": "Md Mahdi",
+        "url": "https://unsplash.com/photos/orange-light-on-black-background-6adJJmewoUg",
+        "license": "Unsplash License",
+        "licenseUrl": "https://unsplash.com/license",
+        "verifiedAt": "2026-11-28"
+      }
+    ],
+    "fullAssetRefs": {
+      "photo-forestBlue": "assets/images/forestBlue.webp",
+      "photo-milkyway": "assets/images/milkyway.webp"
+    }
   },
   {
     "id": "magnet-snap-grid",
@@ -23065,14 +23136,8 @@
     ],
     "tier": "free",
     "desc": "Flip the cap, strike the wheel, close to snuff",
-    "designSize": [
-      400,
-      480
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "designSize": "bleed",
+    "thumbDesignSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -23081,10 +23146,10 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/zippo-flame",
     "thumb": "hero",
-    "module": "js/demos.skeuo.zippo.js?v=5cab1f60e8",
+    "module": "js/demos.skeuo.zippo.js?v=db4db803d7",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/zippo-flame.json?v=8e160f3096",
+    "sourcePreview": "registry/p/zippo-flame.json?v=57bd059d4a",
     "assetRefs": {},
     "rootClass": "d-hardware-zippo",
     "controls": [
@@ -23189,14 +23254,8 @@
     ],
     "tier": "free",
     "desc": "Break the seal to open; seal it again",
-    "designSize": [
-      400,
-      480
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "designSize": "bleed",
+    "thumbDesignSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -23205,10 +23264,10 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/wax-seal-stamp",
     "thumb": "hero",
-    "module": "js/demos.skeuo.wax-seal.js?v=0c5081dd8e",
+    "module": "js/demos.skeuo.wax-seal.js?v=8788385f34",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/wax-seal-stamp.json?v=829b938eda",
+    "sourcePreview": "registry/p/wax-seal-stamp.json?v=581c6a2221",
     "assetRefs": {},
     "rootClass": "d-hardware-wax-seal",
     "controls": [
