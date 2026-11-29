@@ -9,6 +9,10 @@ pre-upgrade state is git tag `v3-verified`.
 - Commit and push directly to `main`; do not open PRs.
 - GitHub Actions stay **disabled** (account budget $0, "stop usage" on). Never enable or re-run
   workflows. Verify locally.
+- The live site (https://tanzir71.github.io/interaction/) deploys from the `gh-pages` branch, not
+  from `.github/workflows/pages.yml`. Pushing `main` does not update it: after pushing, run
+  `node tools/deploy-pages.js`. It runs the fast gates, publishes HEAD's public files to `gh-pages`
+  and waits until the site serves them.
 - Never activate the Pro launch flag, take payments or change the Pricing SOON state.
 - Photo slots: real, licensed dark abstract images by human creators. **No procedural or
   AI-generated imagery.** Credits live in `assets/photo-credits.json`.
@@ -51,6 +55,8 @@ node tools/verify-motion.js --strict
 node --test tools/runtime.test.js tools/shell.test.js
 node tools/serve.js 4173   # then, with PLAYWRIGHT_MODULE pointing at an external Playwright:
 node tools/verify-library.js http://127.0.0.1:4173
+# after pushing main, publish the live site (--dry-run to preview, --force to redeploy):
+node tools/deploy-pages.js
 ```
 `tools/audit-stage-fit.js` is advisory after the Stage unfreeze. `tools/audit-keyboard.js` walks the
 shell routes, palette and dialogs with Tab and reports invisible, clipped, unnamed or covered focus;
