@@ -13354,8 +13354,8 @@ INTRX.meta({
   },
   "drams-034": {
     "designSize": [
-      400,
-      520
+      800,
+      440
     ],
     "stage": {
       "theme": "light",
@@ -13424,8 +13424,8 @@ INTRX.meta({
   },
   "drams-010": {
     "designSize": [
-      400,
-      584
+      800,
+      440
     ],
     "stage": {
       "theme": "light",
@@ -13436,6 +13436,10 @@ INTRX.meta({
       {
         "action": "hover",
         "label": "Hover"
+      },
+      {
+        "action": "surprise",
+        "label": "Surprise"
       }
     ],
     "a11y": {
@@ -13494,8 +13498,8 @@ INTRX.meta({
   },
   "drams-044": {
     "designSize": [
-      400,
-      584
+      800,
+      440
     ],
     "stage": {
       "theme": "light",
@@ -13937,8 +13941,8 @@ INTRX.meta({
   },
   "drams-019": {
     "designSize": [
-      400,
-      584
+      800,
+      440
     ],
     "stage": {
       "theme": "light",
@@ -14107,8 +14111,8 @@ INTRX.meta({
   },
   "drams-047": {
     "designSize": [
-      400,
-      584
+      800,
+      440
     ],
     "stage": {
       "theme": "light",
@@ -14119,6 +14123,10 @@ INTRX.meta({
       {
         "action": "press",
         "label": "Press"
+      },
+      {
+        "action": "beat",
+        "label": "Beat"
       }
     ],
     "a11y": {
