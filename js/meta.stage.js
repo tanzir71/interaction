@@ -11272,10 +11272,7 @@ INTRX.meta({
     ]
   },
   "neumorphic-buttons": {
-    "designSize": [
-      400,
-      480
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "light",
       "overflow": "clip"
@@ -11300,10 +11297,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "mechanical-switch": {
     "designSize": [
@@ -11409,10 +11403,7 @@ INTRX.meta({
     ]
   },
   "paper-stack-cards": {
-    "designSize": [
-      400,
-      480
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "light",
       "overflow": "clip"
@@ -11437,10 +11428,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "glass-refraction-card": {
     "designSize": [
@@ -11616,10 +11604,7 @@ INTRX.meta({
     ]
   },
   "punch-card-keyboard": {
-    "designSize": [
-      400,
-      480
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "light",
       "overflow": "clip"
@@ -11639,16 +11624,10 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      216
-    ]
+    "thumbDesignSize": "bleed"
   },
   "cassette-reels": {
-    "designSize": [
-      400,
-      520
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "light",
       "overflow": "clip"
@@ -11682,10 +11661,7 @@ INTRX.meta({
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "slot-machine-reel": {
     "designSize": [
@@ -11832,10 +11808,7 @@ INTRX.meta({
     "thumbDesignSize": "bleed"
   },
   "op1-panel": {
-    "designSize": [
-      520,
-      560
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "light",
       "overflow": "clip"
@@ -11859,15 +11832,12 @@ INTRX.meta({
     "useCases": [
       "hardware",
       "synth",
-      "dot-matrix"
+      "audio"
     ],
     "tier": "free",
     "thumb": "hero",
     "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumbDesignSize": "bleed"
   },
   "dynamic-notch": {
     "designSize": [
