@@ -17549,15 +17549,8 @@
       "keyboard"
     ],
     "tier": "free",
-    "desc": "Each printable keystroke synthesizes a short filtered-noise thock plus a pitched body tone. Roboto Mono-key timing controls velocity, brightness, and key travel so fast typing feels sharper than deliberate typing.",
-    "designSize": [
-      400,
-      540
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Type a note above a warm-lit 60% keyboard: every keystroke presses its sculpted cap, flashes the switch light underneath and, once you enable sound, synthesizes a filtered-noise thock and a pitched body tone whose brightness follows your typing speed.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -17565,11 +17558,11 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/typing-mechanical",
-    "thumb": "hero",
-    "module": "js/demos.sound.typing-mechanical.js?v=c0a52724e2",
+    "thumb": "full",
+    "module": "js/demos.sound.typing-mechanical.js?v=c58598973d",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/typing-mechanical.json?v=d58989551c",
+    "sourcePreview": "registry/p/typing-mechanical.json?v=0499e32991",
     "assetRefs": {},
     "rootClass": "d-sound-v4-typing",
     "controls": [
@@ -18031,19 +18024,12 @@
     ],
     "useCases": [
       "canvas",
-      "particles",
-      "click"
+      "additive particles",
+      "reflection"
     ],
     "tier": "free",
-    "desc": "Each click launches a rocket that bursts",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Click the night sky over a harbour and a shell climbs from the water and bursts: gold willows, silver strobes, rings and crossettes that light their own smoke and ripple in the reflection",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -18051,30 +18037,12 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/click-fireworks",
-    "thumb": "hero",
-    "module": "js/demos.play.click-fireworks.js?v=897d773c47",
+    "thumb": "full",
+    "module": "js/demos.play.click-fireworks.js?v=d8d3de984c",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/click-fireworks.json?v=a0b32f2296",
-    "assetRefs": {
-      "play-ray-0": "assets/components/play-ray-0.svg",
-      "play-ray-1": "assets/components/play-ray-1.svg",
-      "play-ray-2": "assets/components/play-ray-2.svg",
-      "play-ray-3": "assets/components/play-ray-3.svg",
-      "play-ray-4": "assets/components/play-ray-4.svg",
-      "play-ray-5": "assets/components/play-ray-5.svg",
-      "play-ray-6": "assets/components/play-ray-6.svg",
-      "play-ray-7": "assets/components/play-ray-7.svg",
-      "play-ray-8": "assets/components/play-ray-8.svg",
-      "play-ray-9": "assets/components/play-ray-9.svg",
-      "play-ray-10": "assets/components/play-ray-10.svg",
-      "play-ray-11": "assets/components/play-ray-11.svg",
-      "play-ray-12": "assets/components/play-ray-12.svg",
-      "play-ray-13": "assets/components/play-ray-13.svg",
-      "play-ray-14": "assets/components/play-ray-14.svg",
-      "play-ray-15": "assets/components/play-ray-15.svg",
-      "play-ray-16": "assets/components/play-ray-16.svg"
-    },
+    "sourcePreview": "registry/p/click-fireworks.json?v=58a2cb9aab",
+    "assetRefs": {},
     "rootClass": "d-play-fireworks-v4",
     "controls": [
       {
@@ -18083,7 +18051,8 @@
       },
       {
         "action": "toggle",
-        "label": "Pause sky"
+        "label": "Pause sky",
+        "ariaLabel": "Pause or resume the sky"
       },
       {
         "action": "clear",
@@ -18093,7 +18062,7 @@
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "group"
+      "aria": "application"
     },
     "hint": "Each click launches a rocket that bursts",
     "sourceName": "Seen on: celebration states, campaign launches, ticket confirmations, games, and playful portfolios",
@@ -18117,15 +18086,8 @@
       "shatter"
     ],
     "tier": "free",
-    "desc": "Shake it hard; stress becomes cracks, then shards",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "Grab an edge-lit glass award plaque and shake it hard: strain from your drag velocity opens glowing radial cracks, then the plaque bursts into shards that skid across the table until you repair it.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -18133,38 +18095,34 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/drag-to-break",
-    "thumb": "hero",
-    "module": "js/demos.play.drag-to-break.js?v=5210e94e57",
+    "thumb": "full",
+    "module": "js/demos.play.drag-to-break.js?v=f3b2c96852",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/drag-to-break.json?v=118a3d6446",
-    "assetRefs": {
-      "play-crack-0": "assets/components/play-crack-0.svg",
-      "play-crack-1": "assets/components/play-crack-1.svg",
-      "play-crack-2": "assets/components/play-crack-2.svg",
-      "play-crack-3": "assets/components/play-crack-3.svg",
-      "play-crack-4": "assets/components/play-crack-4.svg",
-      "play-crack-5": "assets/components/play-crack-5.svg"
-    },
+    "sourcePreview": "registry/p/drag-to-break.json?v=1dac028ead",
+    "assetRefs": {},
     "rootClass": "d-play-fracture-v4",
     "controls": [
       {
-        "action": "inspect",
-        "label": "Inspect intact"
+        "action": "shake",
+        "label": "Shake",
+        "ariaLabel": "Shake the plaque"
       },
       {
-        "action": "shake",
-        "label": "Shake"
+        "action": "activate",
+        "label": "Shatter",
+        "ariaLabel": "Shatter the plaque"
       },
       {
         "action": "reset",
-        "label": "Repair"
+        "label": "Repair",
+        "ariaLabel": "Repair the plaque"
       }
     ],
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "group"
+      "aria": "application"
     },
     "hint": "Shake it hard; stress becomes cracks, then shards",
     "sourceName": "Seen on: destructive easter eggs, game interfaces, experimental portfolios, campaign reveals, and playful error states",
@@ -20973,12 +20931,8 @@
       "particles"
     ],
     "tier": "free",
-    "desc": "A native input builds a live 5 by 7 ASCII banner whose deterministic glyph cells fly in, settle, scatter on deletion, and idle-wave by column.",
-    "designSize": [
-      400,
-      320
-    ],
-    "thumbDesignSize": "bleed",
+    "desc": "Type into a full-bleed ASCII banner: every letter is sampled from Geist into a bevel-lit density ramp of glyph cells that decode into place as you type and burst apart when you delete.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -20986,17 +20940,26 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/ascii-type-explode",
-    "thumb": "hero",
-    "module": "js/demos.raster.ascii-type-explode.js?v=595eaf1e64",
+    "thumb": "full",
+    "module": "js/demos.raster.ascii-type-explode.js?v=55a67897bb",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/ascii-type-explode.json?v=585df4b320",
+    "sourcePreview": "registry/p/ascii-type-explode.json?v=466f9850a9",
     "assetRefs": {},
     "rootClass": "d-raster-sim-type-v4",
     "controls": [
       {
+        "action": "activate",
+        "label": "Explode",
+        "ariaLabel": "Explode the banner and reassemble it"
+      },
+      {
+        "action": "next",
+        "label": "Next word"
+      },
+      {
         "action": "reset",
-        "label": "Clear banner"
+        "label": "Reset"
       }
     ],
     "a11y": {
@@ -22059,15 +22022,8 @@
       "broadcast"
     ],
     "tier": "free",
-    "desc": "Two adjacent-time broadcast buffers are woven one row at a time and swap parity on a measured field cadence. Hover raises restrained field flicker and subpixel line jitter while reduced motion keeps a static interlaced composite.",
-    "designSize": [
-      400,
-      400
-    ],
-    "thumbDesignSize": [
-      240,
-      168
-    ],
+    "desc": "A studio monitor weaves a ceramic bust from two time-shifted fields that swap parity every frame: hover or lock the high field and the rows comb apart, jitter and flicker under the scanlines, then settle back to a clean low field.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -22075,14 +22031,13 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/interlace-flicker",
-    "thumb": "hero",
-    "module": "js/demos.raster.interlace.js?v=5f3a16f9f0",
+    "thumb": "full",
+    "module": "js/demos.raster.interlace.js?v=7c18c10c4e",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/interlace-flicker.json?v=3a841424b4",
+    "sourcePreview": "registry/p/interlace-flicker.json?v=5b5118d0e8",
     "assetRefs": {
-      "photo-archGrid": "assets/images/archGrid-800.webp",
-      "photo-forestBlue": "assets/images/forestBlue-800.webp"
+      "photo-portraitC1": "assets/images/portraitC1-800.webp"
     },
     "rootClass": "d-image-field-v4",
     "controls": [
@@ -22099,38 +22054,26 @@
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "img"
+      "aria": "slider"
     },
     "hint": "Alternate fields flicker as intensity rises",
     "sourceName": "Seen on: broadcast graphics, video archives, motion portfolios and analog-media projects",
     "isNew": false,
     "photoCredits": [
       {
-        "key": "archGrid",
-        "asset": "photo-archGrid",
-        "photoId": "Oskm8uY1Et0",
-        "imageId": "photo-1749090445096-5e5ff72c644e",
-        "photographer": "Victoria Wang",
-        "url": "https://unsplash.com/photos/abstract-architecture-showcased-in-stark-monochrome-Oskm8uY1Et0",
-        "license": "Unsplash License",
-        "licenseUrl": "https://unsplash.com/license",
-        "verifiedAt": "2026-11-28"
-      },
-      {
-        "key": "forestBlue",
-        "asset": "photo-forestBlue",
-        "photoId": "7W3X1dAuKqg",
-        "imageId": "photo-1668455199701-284281127a87",
-        "photographer": "Milad Fakurian",
-        "url": "https://unsplash.com/photos/dark-metallic-curved-abstract-shapes-7W3X1dAuKqg",
+        "key": "portraitC1",
+        "asset": "photo-portraitC1",
+        "photoId": "dzYzrbF0HFE",
+        "imageId": "photo-1561910377-c2a014ffd1cd",
+        "photographer": "Ansh Minchekar",
+        "url": "https://unsplash.com/photos/grey-ceramic-womans-face-bust-figurine-dzYzrbF0HFE",
         "license": "Unsplash License",
         "licenseUrl": "https://unsplash.com/license",
         "verifiedAt": "2026-11-28"
       }
     ],
     "fullAssetRefs": {
-      "photo-archGrid": "assets/images/archGrid.webp",
-      "photo-forestBlue": "assets/images/forestBlue.webp"
+      "photo-portraitC1": "assets/images/portraitC1.webp"
     }
   },
   {
@@ -30537,7 +30480,7 @@
       "accessible"
     ],
     "tier": "free",
-    "desc": "Assemble is sampled into a complete field of glyph points. Noise settles into the word, a pointer scatters particles within sixty pixels, and a 170/26 spring returns each point home. Keyboard and touch reach the same field.",
+    "desc": "A word sampled into thousands of glowing points that burn from deep ember to white where they crowd: move through it to blow the particles aside, and a 170/26 spring pulls every point home.",
     "designSize": "bleed",
     "stage": {
       "theme": "dark",
@@ -30547,16 +30490,27 @@
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/fx-particle-text",
     "thumb": "full",
-    "module": "js/demos.fx.fx-particle-text.js?v=99d409b96a",
+    "module": "js/demos.fx.fx-particle-text.js?v=ec970c4df2",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/fx-particle-text.json?v=4c09c0a413",
+    "sourcePreview": "registry/p/fx-particle-text.json?v=a9d6560fa1",
     "assetRefs": {},
     "rootClass": "d-new-fx-particles",
-    "controls": [],
+    "controls": [
+      {
+        "action": "activate",
+        "label": "Scatter",
+        "ariaLabel": "Scatter the particles"
+      },
+      {
+        "action": "next",
+        "label": "Next word"
+      }
+    ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "application"
     },
     "hint": "Text assembles from dots; the pointer scatters it",
     "sourceName": "Seen on: ReverseUI Particle Text Reveal pattern",
@@ -36376,19 +36330,12 @@
     ],
     "useCases": [
       "Play & Easter Eggs",
-      "sling",
-      "accessible"
+      "projectile",
+      "rigid bodies"
     ],
     "tier": "free",
-    "desc": "Pull the ball back, aim its dotted trajectory and release toward the target. The full scene keeps launch history and a complete flight with gravity and contact bounce.",
-    "designSize": [
-      640,
-      520
-    ],
-    "thumbDesignSize": [
-      244,
-      160
-    ],
+    "desc": "Pull a steel ball back in a graphite slingshot, read the glowing arc and let go: the latex bands snap, the ball flies and a pyramid of six tins tumbles off its plinth.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -36396,25 +36343,31 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/play-slingshot",
-    "thumb": "hero",
-    "module": "js/demos.playext.play-slingshot.js?v=bc820bac22",
+    "thumb": "full",
+    "module": "js/demos.playext.play-slingshot.js?v=5425c49990",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/play-slingshot.json?v=9e9b310cec",
+    "sourcePreview": "registry/p/play-slingshot.json?v=76f1414d29",
     "assetRefs": {},
     "rootClass": "d-ext-play-sling",
     "controls": [
       {
-        "action": "replay",
-        "label": "Drag"
+        "action": "activate",
+        "label": "Launch",
+        "ariaLabel": "Launch with the current aim"
+      },
+      {
+        "action": "reset",
+        "label": "Restack"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "application"
     },
     "hint": "Pull back, aim the arc, release",
-    "sourceName": "Seen on: bencho Slingshot pattern family",
+    "sourceName": "Seen on: arcade landing pages, game onboarding, 404 easter eggs and playful product launches",
     "isNew": true
   },
   {
@@ -36433,18 +36386,11 @@
     "useCases": [
       "Play & Easter Eggs",
       "coin",
-      "accessible"
+      "relief lighting"
     ],
     "tier": "free",
-    "desc": "Flip a coin with two physical faces, a visible rim and a settling bounce. Each local toss chooses heads or tails and keeps its result in the full history.",
-    "designSize": [
-      640,
-      520
-    ],
-    "thumbDesignSize": [
-      132,
-      144
-    ],
+    "desc": "Toss a bimetallic one-lumen coin: it climbs toward you, turns end over end showing its reeded edge, lands, rocks and settles on heads or tails with a fair random bit and a running tally.",
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -36452,27 +36398,27 @@
     "libs": [],
     "addedAt": "2026-11",
     "url": "https://intrx.vercel.app/#/c/play-coin-flip",
-    "thumb": "hero",
-    "module": "js/demos.playext.play-coin-flip.js?v=750d430df7",
+    "thumb": "full",
+    "module": "js/demos.playext.play-coin-flip.js?v=1e429a195b",
     "assetBundle": "js/demo-assets.js?v=0edbfb46b7",
     "exportBundle": "js/export-data.js?v=3333424991",
-    "sourcePreview": "registry/p/play-coin-flip.json?v=256c83d699",
-    "assetRefs": {
-      "svg-play-ext-0": "assets/components/play-ext/play-ext-0.svg"
-    },
+    "sourcePreview": "registry/p/play-coin-flip.json?v=00fc74d8da",
+    "assetRefs": {},
     "rootClass": "d-ext-play-coin",
     "controls": [
       {
         "action": "replay",
-        "label": "Press"
+        "label": "Toss",
+        "ariaLabel": "Toss the coin"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "group"
     },
     "hint": "The coin spins up, wobbles and lands",
-    "sourceName": "Seen on: bencho Coin pattern family",
+    "sourceName": "Seen on: decision helpers, onboarding easter eggs, game lobbies and playful empty states",
     "isNew": true
   },
   {

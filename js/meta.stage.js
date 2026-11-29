@@ -8940,10 +8940,7 @@ INTRX.meta({
     ]
   },
   "typing-mechanical": {
-    "designSize": [
-      400,
-      540
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -8975,12 +8972,8 @@ INTRX.meta({
       "keyboard"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "theremin-pad": {
     "designSize": [
@@ -9239,10 +9232,7 @@ INTRX.meta({
     ]
   },
   "click-fireworks": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -9255,7 +9245,8 @@ INTRX.meta({
       },
       {
         "action": "toggle",
-        "label": "Pause sky"
+        "label": "Pause sky",
+        "ariaLabel": "Pause or resume the sky"
       },
       {
         "action": "clear",
@@ -9265,26 +9256,19 @@ INTRX.meta({
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "group"
+      "aria": "application"
     },
     "useCases": [
       "canvas",
-      "particles",
-      "click"
+      "additive particles",
+      "reflection"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "drag-to-break": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -9292,22 +9276,25 @@ INTRX.meta({
     "trigger": "drag",
     "controls": [
       {
-        "action": "inspect",
-        "label": "Inspect intact"
+        "action": "shake",
+        "label": "Shake",
+        "ariaLabel": "Shake the plaque"
       },
       {
-        "action": "shake",
-        "label": "Shake"
+        "action": "activate",
+        "label": "Shatter",
+        "ariaLabel": "Shatter the plaque"
       },
       {
         "action": "reset",
-        "label": "Repair"
+        "label": "Repair",
+        "ariaLabel": "Repair the plaque"
       }
     ],
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "group"
+      "aria": "application"
     },
     "useCases": [
       "drag",
@@ -9315,12 +9302,8 @@ INTRX.meta({
       "shatter"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "pet-the-blob": {
     "designSize": [
@@ -10656,10 +10639,7 @@ INTRX.meta({
     ]
   },
   "ascii-type-explode": {
-    "designSize": [
-      400,
-      320
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -10667,8 +10647,17 @@ INTRX.meta({
     "trigger": "type",
     "controls": [
       {
+        "action": "activate",
+        "label": "Explode",
+        "ariaLabel": "Explode the banner and reassemble it"
+      },
+      {
+        "action": "next",
+        "label": "Next word"
+      },
+      {
         "action": "reset",
-        "label": "Clear banner"
+        "label": "Reset"
       }
     ],
     "a11y": {
@@ -10683,9 +10672,8 @@ INTRX.meta({
       "particles"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": "bleed"
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "terminal-window": {
     "designSize": [
@@ -11190,10 +11178,7 @@ INTRX.meta({
     ]
   },
   "interlace-flicker": {
-    "designSize": [
-      400,
-      400
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -11213,7 +11198,7 @@ INTRX.meta({
     "a11y": {
       "keyboard": true,
       "reducedMotion": true,
-      "aria": "img"
+      "aria": "slider"
     },
     "useCases": [
       "canvas",
@@ -11221,12 +11206,8 @@ INTRX.meta({
       "broadcast"
     ],
     "tier": "free",
-    "thumb": "hero",
-    "addedAt": "2026-11",
-    "thumbDesignSize": [
-      240,
-      168
-    ]
+    "thumb": "full",
+    "addedAt": "2026-11"
   },
   "posterize-hover": {
     "designSize": [
@@ -15736,10 +15717,21 @@ INTRX.meta({
       "overflow": "clip"
     },
     "trigger": "hover",
-    "controls": [],
+    "controls": [
+      {
+        "action": "activate",
+        "label": "Scatter",
+        "ariaLabel": "Scatter the particles"
+      },
+      {
+        "action": "next",
+        "label": "Next word"
+      }
+    ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "application"
     },
     "tier": "free",
     "thumb": "full",
@@ -18442,10 +18434,7 @@ INTRX.meta({
     "addedAt": "2026-11"
   },
   "play-slingshot": {
-    "designSize": [
-      640,
-      520
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -18453,34 +18442,33 @@ INTRX.meta({
     "trigger": "drag",
     "controls": [
       {
-        "action": "replay",
-        "label": "Drag"
+        "action": "activate",
+        "label": "Launch",
+        "ariaLabel": "Launch with the current aim"
+      },
+      {
+        "action": "reset",
+        "label": "Restack"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "application"
     },
     "tier": "free",
-    "thumb": "hero",
-    "thumbDesignSize": [
-      244,
-      160
-    ],
+    "thumb": "full",
     "origin": "extension",
     "isNew": true,
     "useCases": [
       "Play & Easter Eggs",
-      "sling",
-      "accessible"
+      "projectile",
+      "rigid bodies"
     ],
     "addedAt": "2026-11"
   },
   "play-coin-flip": {
-    "designSize": [
-      640,
-      520
-    ],
+    "designSize": "bleed",
     "stage": {
       "theme": "dark",
       "overflow": "clip"
@@ -18489,25 +18477,23 @@ INTRX.meta({
     "controls": [
       {
         "action": "replay",
-        "label": "Press"
+        "label": "Toss",
+        "ariaLabel": "Toss the coin"
       }
     ],
     "a11y": {
       "keyboard": true,
-      "reducedMotion": true
+      "reducedMotion": true,
+      "aria": "group"
     },
     "tier": "free",
-    "thumb": "hero",
-    "thumbDesignSize": [
-      132,
-      144
-    ],
+    "thumb": "full",
     "origin": "extension",
     "isNew": true,
     "useCases": [
       "Play & Easter Eggs",
       "coin",
-      "accessible"
+      "relief lighting"
     ],
     "addedAt": "2026-11"
   },
